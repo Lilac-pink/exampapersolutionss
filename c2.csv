@@ -1,0 +1,5458 @@
+﻿subject,chapter,year,question,option_a,option_b,option_c,option_d,answer,concept,solution,mistake,question_diagram,solution_diagram,diagram_alt,slug
+Physics,Chapter classification pending,2025,"Consider a water tank shown in the figure. It has one 
+wall at x = L and can be taken to be very wide in the 
+z direction. When filled with a liquid of surface 
+tension S and density , the liquid surface makes 
+angle o(o << 1) with the x-axis at x = L. If y(x) is 
+the height of the surface then the equation for y(x) 
+is: 
+ 
+ 
+(take (x) = sin (x) = tan (x) = 
+,
+dy
+g
+dx
+ is the 
+acceleration due to gravity)","2
+2
+
+=
+d y
+g x
+S
+dx","2
+2
+
+=
+d y
+g y
+S
+dx","2
+2
+
+=
+d y
+g
+S
+dx","
+=
+dy
+g x
+dx
+S",B,Surface tension and hydrostatic pressure,"1. The liquid surface is curved, so surface tension creates a pressure difference across it.
+2. For a very small slope, the curvature is approximately d²y/dx².
+3. The pressure due to surface tension is therefore S(d²y/dx²).
+4. At height y above the reference level, the hydrostatic pressure difference is ρgy.
+5. Balance the two pressure differences: S(d²y/dx²) = ρgy.
+6. Rearranging gives d²y/dx² = (ρg/S)y. This is option 2.","Confusing the surface-tension pressure with the hydrostatic pressure, or using x instead of the surface height y.",Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 2; diagram/visual options are not fully represented in extracted text.",neet-2025-physics-q1
+Physics,Chapter classification pending,2025,"A microscope has an objective of focal length 2 cm, 
+eyepiece of focal length 4 cm and the tube length of 
+40 cm. If the distance of distinct vision of eye is 25 cm, 
+the magnification in the microscope is",100,125,150,250,B,Magnifying power of a compound microscope,"1. For a compound microscope in normal adjustment, magnifying power is approximately (tube length / objective focal length) × (least distance of distinct vision / eyepiece focal length).
+2. Substitute the values: (40/2) × (25/4).
+3. 40/2 = 20 and 25/4 = 6.25.
+4. Magnifying power = 20 × 6.25 = 125.
+5. Therefore, option 2 is correct.",Using the wrong focal length for the objective/eyepiece or forgetting the near-point distance factor.,No,No,,neet-2025-physics-q2
+Physics,Chapter classification pending,2025,"An electron (mass 9 × 10–31 kg and charge 1.6 ×10–19 C) 
+moving with speed c/100 (c = speed of light) is 
+injected into a magnetic field B of magnitude 9 × 10–4 T 
+perpendicular to its direction of motion. We wish to 
+apply an uniform electric E together with the 
+magnetic field so that the electron does not deflect 
+from its path. Then (speed of light c = 3 × 108 ms–1)","E is perpendicular to B and 
+ 
+ 
+its magnitude is 27 × 104 V m–1","E is perpendicular to B and 
+ 
+ 
+its magnitude is 27 × 102 V m–1","E is parallel to B and 
+ 
+ 
+its magnitude is 27 × 102 V m–1","E is parallel to B and 
+ 
+ 
+its magnitude is 27 × 104 V m–1",B,For zero lorentz force E must be perpendicular to,"For zero lorentz force E must be perpendicular to
+B
+,",,No,No,,neet-2025-physics-q3
+Physics,Chapter classification pending,2025,"There are two inclined surfaces of equal length (L) 
+and same angle of inclination 45º with the 
+horizontal. One of them is rough and the other is 
+perfectly smooth A given body takes 2 times as 
+much time to slide down on rough surface than on 
+the smooth surface. The coefficient of kinetic 
+friction (k) between the object and the rough 
+surface is close to",0.25,0.40,0.5,0.75,D,Thought for 8 seconds,"Thought for 8 seconds
+ (smooth)
+ (rough)",,No,No,,neet-2025-physics-q4
+Physics,Chapter classification pending,2025,"The kinetic energies of two similar cars A and B are 
+100 J and 225 J respectively. On applying breaks, 
+car A stops after 1000 m and car B stops after 1500 m. 
+If FA and FB are the forces applied by the breaks on 
+cars A and B, respectively, then the ratio FA/FB is","3
+2","2
+3","1
+3","1
+2",B,Work-energy theorem,"1. The work done by the braking force removes the car's initial kinetic energy.
+2. From the work-energy theorem, F × stopping distance = initial kinetic energy.
+3. For car A: F_A = 100/1000 = 0.10 N.
+4. For car B: F_B = 225/1500 = 0.15 N.
+5. Therefore F_A/F_B = 0.10/0.15 = 2/3. Option 2 is correct.",Using force = kinetic energy × distance instead of dividing energy by stopping distance.,No,No,,neet-2025-physics-q5
+Physics,Chapter classification pending,2025,"The current passing through the battery in the given 
+circuit is:",2.0 A,0.5 A,2.5 A,1.5 A,B,Resistance of,"Resistance of 
+ ia removed as it is balanced
+wheatstone bridge",,No,No,,neet-2025-physics-q6
+Physics,Chapter classification pending,2025,"A bob of heavy mass m is suspended by a light string 
+of length l. The bob is given a horizontal velocity v0 
+as shown in figure. If the string gets slack at some 
+point P making an angle  from the horizontal, the 
+ratio of the speed v of the bob at point P to its initial 
+speed v0 is:","(
+)
+12
+sin","12
+1
+2
+3 sin
+
+
+
+
++
+
+
+","12
+cos
+2
+3 sin
+
+
+
+
+
++
+
+
+","12
+sin
+2
+3 sin
+
+
+
+
+
++
+
+
+
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",D,At point P,"At point P
+Using energy conservation between lowest point
+and P.
+From i",,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 2; diagram/visual options are not fully represented in extracted text.",neet-2025-physics-q7
+Physics,Chapter classification pending,2025,"The output (Y) of the given logic implementation is 
+similar to the output of an/a _______gate.",AND,NAND,OR,NOR,D,A,"A
+B
+C
+D
+Y
+0
+0
+1
+1
+1
+0
+1
+0
+0
+0
+1
+0
+0
+0
+0
+1
+1
+0
+0
+0
+So it is a NOR gate.",,No,No,,neet-2025-physics-q8
+Physics,Chapter classification pending,2025,"The electric field in a plane electromagnetic wave is 
+given by 
+ 
+Ez = 60 cos (5x + 1.5 ×109 t)V/m. 
+ 
+Then expression for the corresponding magnetic 
+field is (here subscripts denote the direction of the 
+field):",By = 2 × 10–7 cos (5x + 1.5 × 109t)T,Bx = 2 × 10–7 cos (5x + 1.5 × 109t)T,Bz = 60cos (5x + 1.5 × 109t)T,By = 60sin (5x + 1.5 × 109t)T,A,.,".
+Phase is 
+ ⇒ propagation along 
+.
+So B is along Y–axis 
+ 
+ | 
+ | 
+= Sz. dθ = (dx)zρgy
+Fy
+= weight   of    liquid    lifted. ...... (1)
+tanθ ≃θ =
+dy
+dx
+⇒
+=
+dθ
+dx
+y
+d2
+dx2
+dθ =
+. dx            . ...... (2)
+y
+d2
+dx2
+from    equations   (1)   and   (2)
+Sz (
+. dx) = (dx)zρgy
+y
+d2
+dx2
+=
+. y
+y
+d2
+dx2
+ρg
+S
+m =
+ 
+=
+ 
+= 20 × 6.25 = 125
+L
+fo
+D
+fe
+40
+2
+25
+4
+qE = qvB
+v = c/100 = 3 ×
+ 
+106 m s−1
+B = 9 ×
+T
+10−4
+E = vB = (3 ×
+)(9 ×
+) = 27
+106
+10−4
+× 102 V m−1
+= g sin
+as
+45∘
+= g sin
+−
+g cos
+ar
+45∘
+μk
+45∘
+=
+= 2   ⟹  
+=
+tr
+ts
+as
+ar
+−−
+−
+√
+ar
+as
+4
+g sin
+−
+g cos
+=
+  
+45∘
+μk
+45∘
+g sin 45∘
+4
+⟹  
+=
+=
+tan
+= 0.75
+μk
+3 sin 45∘
+4 cos 45∘
+3
+4
+45∘
+F = KE
+s
+= 100/1000 = 0.10  N,   
+= 225/1500
+FA
+FB
+= 0.15 N
+/
+= 0.10/0.15 =
+FA FB
+2
+3
+6Ω
+=
+=
+Ω
+RBE
+4×8
+4+8
+8
+3
+= (
++ 1.5 + 5.5 +
+)Ω
+RTotal
+8
+3
+1
+3
+= 10 Ω
+V = i Rotal
+5 = i × 10
+i = 0.5 A
+mg  sin θ = mv2
+l
+v =
+..... (i)
+gl  sin θ
+−
+−
+−−−−
+√
+m
+=
+m
++ mg (l + l  sin θ).... (ii)
+1
+2
+v2
+0
+1
+2
+v2
+=
+v0
+3g l  sin θ + 2gl
+−
+−
+−−−−−−−−−
+√
+=
+v
+v0
+sin θ
+2+3 sin θ
+−
+−
+−−−−
+√
+= 60 cos(5x + 1.5 ×
+t) V 
+Ez
+109
+m−1
+=
+/c = 60/(3 ×
+) = 2 ×
+ T
+B0
+E0
+108
+10−7
+kx + ωt
+−xˆ
+
+NEET",,No,No,,neet-2025-physics-q9
+Physics,Chapter classification pending,2025,"A ball of mass 0.5 kg is dropped from a height of 40 m. 
+The ball hits the ground and rises to a height of 10 
+m. The impulse imparted to the ball during its 
+collision with the ground is 
+ 
+(Take g = 9.8 m/s2)",21 Ns,7 Ns,0,84 Ns,A,Initial speed just before impact,"Initial speed just before impact
+(downward).
+Rebound speed (to reach 10 m)
+(upward).
+Impulse 
+ (units: kg m s⁻¹ = N
+s).",,No,No,,neet-2025-physics-q10
+Physics,Chapter classification pending,2025,"AB is a part of an electrical circuit (see figure). The 
+potential difference “VA – VB”, at the instant when 
+current i = 2 A and is increasing at a rate of 1 
+amp/second is:",5 volt,6 volt,9 volt,10 volt,D,The potential drop across an inductor is,"The potential drop across an inductor is 
+;
+across a resistor it is 
+; the ideal battery adds
+its emf. Summing these gives the net potential
+difference 
+.",,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 3; diagram/visual options are not fully represented in extracted text.",neet-2025-physics-q11
+Physics,Chapter classification pending,2025,"A 2 amp current is flowing through two different 
+small circular copper coils having radii ratio 1:2. 
+The ratio of their respective magnetic moments will 
+be",1:4,1:2,2:1,4:1,A,for a circular coil.,"for a circular coil.
+With the same current (2 A) and equal single
+turns,
+magnetic moment is proportional to the square
+of the coil’s radius, so doubling the radius
+quadruples the moment.",,No,No,,neet-2025-physics-q12
+Physics,Chapter classification pending,2025,"In a certain camera, a combination of four similar 
+thin convex lenses are arranged axially in contact. 
+Then the power of the combination and the total 
+magnification in comparison to the power (p) and 
+magnification 
+(m) 
+for 
+each lens 
+will 
+be, 
+respectively–",4p and 4m,p4 and 4m,4p and m4,p4 and m4,C,"For thin lenses in contact, powers add:","For thin lenses in contact, powers add:
+.
+Each lens gives linear magnification 
+;
+successive elements multiply, so the overall
+magnification is
+ (dimensionless).
+Hence the combination has power 
+ and
+magnification 
+.
+ 
+ and 
+ — follows from the additive power
+law for co‑axial lenses and the multiplicative rule
+for successive magnifications.",,No,No,,neet-2025-physics-q13
+Physics,Chapter classification pending,2025,"An oxygen cylinder of volume 30 litre has 18.20 
+moles of oxygen. After some oxygen is withdrawn 
+from the cylinder, its gauge pressure drops to 11 
+atmospheric pressure at temperature 27ºC. The mass 
+of the oxygen withdrawn from the cylinder is nearly 
+equal to : 
+ 
+[Given, 
+1
+1
+100
+,
+12
+−
+−
+=
+R
+J mol
+K
+ and molecular mass 
+of O2 = 32, 1 atm pressure = 1.01 ×105 N/m2]",0.125 kg,0.144 kg,0.116 kg,0.156 kg,C,Use,"Use 
+ (ideal gas,
+).
+Before withdrawal 
+.
+After withdrawal  Gauge 
+ ⇒
+absolute 
+.
+Moles removed 
+.
+Mass withdrawn
+.
+ideal-gas relation gives the number of moles
+remaining; their difference times molar mass
+yields the mass of oxygen taken out.",,No,No,,neet-2025-physics-q14
+Physics,Chapter classification pending,2025,"In some appropriate units, time (t) and position (x) 
+relation of a moving particle is given by t = x2 + x. 
+The acceleration of the particle is","3
+2
+(
+2)
+−
++
+x","3
+2
+(2
+1)
+−
++
+x","3
+2
+(
+1)
++
++
+x","2
+2
+1
++
++
+x
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",B,Velocity and acceleration from position-time relation,"1. The question gives t = x² + x. Differentiate with respect to x: dt/dx = 2x + 1.
+2. Velocity is v = dx/dt, so v = 1/(2x + 1).
+3. Acceleration is a = dv/dt. Use the chain rule: a = (dv/dx)(dx/dt).
+4. Differentiate v: dv/dx = -2/(2x + 1)². Also dx/dt = v = 1/(2x + 1).
+5. Multiply: a = -2/(2x + 1)³. Option 2 is correct.",Forgetting that acceleration is dv/dt and that the chain rule is needed because v is expressed in x.,No,No,,neet-2025-physics-q15
+Physics,Chapter classification pending,2025,"To an ac power supply of 220 V at 50 Hz, a resistor 
+of 20 Ω, a capacitor of reactance 25 Ω and an 
+inductor of reactance 45 Ω are connected in series. 
+The corresponding current in the circuit and the 
+phase angle between the current and the voltage is, 
+respectively:",7.8 A and 30°,7.8 A and 45°,15.6 A and 30°,15.6 A and 45°,B,,"null
+(current lags, net inductive)
+current 
+, phase angle 
+; results follow
+directly from the series-RLC impedance and
+phase relations.",,No,No,,neet-2025-physics-q16
+Physics,Chapter classification pending,2025,"The Sun rotates around its centre once in 27 days. 
+What will be the period of revolution if the Sun were 
+to expand to twice its present radius without any 
+external influence? Assume the Sun to be a sphere 
+of uniform density.",100 days,105 days,115 days,108 days,D,Angular momentum about the axis is conserved,"Angular momentum about the axis is conserved
+(no external torque).
+When the radius doubles: 
+.
+ 
+ | 
+ | 
+= 2 ×
+cos(5x + 1.5 ×
+t) T
+By
+10−7
+109
+=
+=
+= 28  
+vi
+2gh
+−−
+−
+√
+2(9.8)(40)
+−
+−
+−−−−−−
+√
+m s−1
+=
+=
+= 14  
+vf
+2gh′
+−−
+−−
+√
+2(9.8)(10)
+−
+−
+−−−−−−
+√
+m s−1
+J = m (
+−(−)) = m (
++
+)
+vf
+vi
+vf
+vi
+= 0.5 (14 + 28) = 21  N s
+Elements from A→B: Inductor (L = 1 H)  ,
+  Battery 5 V ( + on A-side )  ,
+  Resistor (R = 2 Ω)
+VAB=
++
++
+Vind
+Vbat
+VR
+= L
++ 5 V + IR
+di
+dt
+= 1 H (1 
+) + 5 V + (2 A)(2 Ω)
+A s−1
+= 1 V + 5 V + 4 V = 10 V
+L di/dt
+IR
+−
+VA
+VB
+m = NIA
+=
+=
+=
+=
+.
+m1
+m2
+A1
+A2
+πr2
+1
+πr2
+2
+(
+)
+1
+2
+2
+1
+4
+=
++
++
++
+= 4p
+Pcomb
+P1
+P2
+P3
+P4
+m
+M = m × m × m × m = m4
+4p
+m4
+4p
+m4
+PV = nRT
+R = 100/12 J mol−1K−1
+= 18.20 mol
+ni
+P = 11 atm
+= 12(1.01 ×
+) Pa
+Pf
+105
+=
+=
+nf
+V
+Pf
+RT
+12(1.01 ×
+)(0.03)
+105
+(
+)(300)
+100
+12
+≈14.55 mol
+=
+−
+≈3.65 mol
+nw
+ni
+nf
+m =
+= 3.65 × 32 g ≈0.116 kg
+nwMO2
+v =
+=
+=
+.
+dx
+dt
+(
+)
+dt
+dx
+−1
+1
+2x + 1
+a =
+=
+ 
+ (Chain Rule)
+dv
+dt
+dv
+dx
+dx
+dt
+= [−
+]  
+= −
+.
+2
+(2x+1)2
+1
+2x+1
+2
+(2x+1)3
+= V /Z = 220/28.3 ≈7.8  A
+Irms
+ϕ =
+ ((
+−
+)/R) =
+(1)
+tan−1
+XL
+XC
+tan−1
+= 45∘
+7.8 A
+45∘
+=
+,
+I1ω1
+I2ω2
+I =
+M
+ (uniform solid sphere)
+2
+5
+R2
+= 4
+I2
+I1
+
+NEET
+period scales as 
+ for uniform-density spheres
+under angular-momentum conservation.",,No,No,,neet-2025-physics-q17
+Physics,Chapter classification pending,2025,"A model for quantized motion of an electron in a 
+uniform magnetic field B states that the flux passing 
+through the orbit of the electron is n(h/e) where n is 
+an integer, h is Planck's constant and e is the 
+magnitude of electron's charge. According to the 
+model, the magnetic moment of an electron in its 
+lowest energy state will be (m is the mass of the 
+electron)","he
+m
+","2
+he
+m
+","heB
+m
+","2
+heB
+m
+",B,For uniform circular motion,"For uniform circular motion
+Current in the orbit
+Magnetic moment",,No,No,,neet-2025-physics-q18
+Physics,Chapter classification pending,2025,"Three identical heat conducting rods are connected 
+in series as shown in the figure. The rods on the 
+sides have thermal conductivity 2K while that in the 
+middle has thermal conductivity K. The left end of 
+the combination is maintained at temperature 3T and 
+the right end at T. The rods are thermally insulated 
+from outside. In steady state, temperature at the left 
+junction is T1 and that at the right junction is T2. The 
+ratio T1/T2 is:","3
+2","4
+3","5
+3","5
+4",C,Steady heat current (rods all length L):,"Steady heat current (rods all length L):
+Let that common value be .
+From the two end equalities:
+  ⇒ 
+    ⇒ 
+Insert into 
+:
+Thus 
+.",,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 4; diagram/visual options are not fully represented in extracted text.",neet-2025-physics-q19
+Physics,Chapter classification pending,2025,"The plates of a parallel plate capacitor are separated 
+by d. Two slabs of different dielectric constant K1 
+and K2 with thickness 3
+and
+,
+8
+2
+d
+d
+ respectively are 
+inserted in the capacitor. Due to this, the capacitance 
+becomes two times larger than when there is nothing 
+between the plates. 
+ 
+If K1 = 1.25 K2, the value of K1 is:",2.66,2.33,1.60,1.33,A,equivalent capacitance (series):,"equivalent capacitance (series):
+multiply by 8",,No,No,,neet-2025-physics-q20
+Physics,Chapter classification pending,2025,"Two cities X and Y are connected by a regular bus 
+service with a bus leaving in either direction every 
+T min. A girl is driving scooty with a speed of 
+60 km/h in the direction X to Y notices that a bus 
+goes past her every 30 minutes in the direction of 
+her motion, and every 10 minutes in the opposite 
+direction. Choose the correct option for the period T 
+of the bus service and the speed (assumed constant) 
+of the buses.","9 min, 40 km/h","25 min, 100 km/h","10 min, 90 km/h","15 min, 120 km/h",D,Let bus speed =,"Let bus speed = 
+; buses leave each
+city every 
+ min.
+Spacing between successive buses in either lane
+ km.
+Same direction (girl overtaken every 30 min = 0.5
+h):
+Opposite direction (bus meets her every 10 min =
+ h):
+Equating 
+ from (i) and (ii):
+Putting the value of V in (ii):
+Answer: 15 min period, 120 km h⁻¹ bus speed .",,No,No,,neet-2025-physics-q21
+Physics,Chapter classification pending,2025,"A uniform rod of mass 20 kg and length 5 m leans 
+against a smooth vertical wall making an angle of 
+60° with it. The other end rests on a rough horizontal 
+floor. The friction force that the floor exerts on the 
+rod is: 
+ 
+(take g = 10 m/s2)",100 N,100 3 N,200 N,"200 3 N 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",B,Weight,"Weight
+.
+ 
+ | 
+ | 
+=
+     ⟹    
+=
+= 4
+ω2
+ω1
+4
+T2
+2π
+ω2
+T1
+= 4 × 27 days = 108 days
+T2
+R2
+ϕ = BA
+B π
+= n ,   n = 1   ⇒  
+=
+r2
+h
+e
+r2
+h
+πeB
+evB =
+   ⇒  v =
+mv2
+r
+eBr
+m
+I =
+=
+=
+e
+T
+ev
+2πr
+B
+e2
+2πm
+μ = IA = Iπ
+=
+ π
+=
+ 
+r2
+B
+e2
+2πm
+r2
+B
+e2
+2πm
+h
+eB
+=
+he
+2πm
+2KA
+= KA
+= 2KA
+  .
+3T−T1
+L
+−
+T1
+T2
+L
+−T
+T2
+L
+2(3T −
+) =
+−
+= 2(
+−T).
+T1
+T1
+T2
+T2
+J
+J = 2(3T −
+)
+T1
+= 3T −
+T1
+J
+2
+J = 2(
+−T)
+T2
+= T +
+T2
+J
+2
+−
+= J
+T1
+T2
+(3T −
+) −(T +
+) = J     ⟹    J = T.
+J
+2
+J
+2
+=
+,   
+=
+T1
+5T
+2
+T2
+3T
+2
+=
+T1
+T2
+5
+3
+=
+=
+=
+(
+)
+C1
+A
+K1∈0
+t1
+A
+K1∈0
+3d
+8
+8
+3K1
+∈ A
+0
+d
+= 8
+3K1C0
+=
+=
+= 2
+(
+)
+C2
+A
+K2∈0
+t2
+A
+K2∈0
+(
+)
+d
+2
+K2
+ A
+∈0
+d
+= 2K2C0
+=
+=
+= 8 (
+) = 8
+Cair
+1(
+A)
+∈0
+t3
+ A
+∈0
+(
+)
+d
+8
+ A
+∈0
+d
+C0
+=
++
++
+1
+Cnew
+1
+C1
+1
+C2
+1
+Cair
+=
++
++
+1
+Cnew
+1
+8
+3 K1C0
+1
+2K2C0
+1
+8C0
+= [
++
++
+] ×
+1
+Cnew
+3
+8K1
+1
+2K2
+1
+8
+1
+C0
+∴
+= 2
+Cnew
+C0
+=
++
++
+1
+2
+3
+8K1
+1
+2K2
+1
+8
+−
+=
++
+1
+2
+1
+8
+3
+8K1
+1
+2K2
+=
++
+3
+8
+3
+8K1
+4
+8K2
+3 =
++
+3
+K1
+4
+K2
+= 1.25,
+= ( ).
+K1
+K2
+5
+4
+K2
+3 = 12+20
+5K2
+[
+=
+]
+K2
+32
+15
+=
+=
+=
+K1
+5
+4K2
+160
+60
+16
+6
+=
+K1
+8
+3
+≈2.667
+K1
+V km h−1
+T
+s = V  (T/60)
+= 0.5   ⟹  
+= 0.5.
+s
+V −60
+V T
+60(V −60)
+(i)
+1/6
+=
+   ⟹  
+=
+.
+s
+V +60
+1
+6
+V T
+60(V +60)
+1
+6
+(ii)
+T
+30 ×
+= 10 ×
+   ⇒  3(V −60)
+V −60
+V
+V +60
+V
+= V + 60 ⇒V = 120
+.
+km h−1
+T = 10 ×
+= 10 ×
+= 15 min.
+V +60
+V
+180
+120
+W = mg = 20 kg × 10
+= 200N
+m s−2
+
+NEET
+Rod angle with horizontal
+.
+Equilibrium
+Torque about O (anticlockwise = clockwise):
+Hence friction 
+.",,No,No,,neet-2025-physics-q22
+Physics,Chapter classification pending,2025,"In an oscillating spring mass system, a spring is 
+connected to a box filled with sand. As the box 
+oscillates, sand leaks slowly out of the box vertically 
+so that the average frequency ω(t) and average 
+amplitude A(t) of the system change with time t. 
+Which one of the following options schematically 
+depicts these changes correctly?",,,,,B,For a spring – mass oscillator,"For a spring – mass oscillator 
+.
+Sand leaks out ⇒ mass 
+ gradually
+decreases ⇒ 
+ increases with
+time.
+as every grain that leaves, so the total
+mechanical energy falls and the amplitude
+ decreases steadily.
+The only sketch showing ω(t) rising while A(t) falls
+is.",,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 5; diagram/visual options are not fully represented in extracted text.",neet-2025-physics-q23
+Physics,Chapter classification pending,2025,"A balloon is made of a material of surface tension S 
+and its inflation outlet (from where gas is filled in 
+it) has small area A. It is filled with a gas of density 
+ρ and takes a spherical shape of radius R. When the 
+gas is allowed to flow freely out of it, its radius r 
+changes from R to 0 (zero) in time T. If the speed 
+v(r) of gas coming out of the balloon depends on r 
+as ra and T
+S A
+R
+
+
+
+
+
+","1
+1
+3
+,
+,
+1,
+1,
+2
+2
+2
+a =
+=
+= −
+= +
+=","1
+1
+1
+5
+,
+,
+1,
+,
+2
+2
+2
+2
+a = −
+= −
+= −
+= −
+=","1
+1
+1
+7
+,
+,
+1,
+,
+2
+2
+2
+2
+a = −
+= −
+= −=
+=","1
+1
+1
+1
+7
+,
+,
+,
+,
+2
+2
+2
+2
+2
+a =
+=
+= −
+=
+=",C,Excess pressure in a spherical balloon,"Excess pressure in a spherical balloon
+Outlet speed (Bernoulli)
+Volume flow through the small hole equals the
+loss of balloon volume:
+Hence
+So 
+ with",,No,No,,neet-2025-physics-q24
+Physics,Chapter classification pending,2025,"Consider the diameter of a spherical object being 
+measured with the help of a Vernier callipers. 
+Suppose its 10 Vernier Scale Divisions (V.S.D.) are 
+equal to its 9 Main Scale Divisions (M.S.D.). The 
+least division in the M.S. is 0.1 cm and the zero of 
+V.S. is at x = 0.1 cm when the jaws of Vernier 
+callipers are closed. 
+ 
+If the main scale reading for the diameter is 
+M = 5 cm and the number of coinciding vernier 
+division is 8, the measured diameter after zero error 
+correction, is:",5.18 cm,5.08 cm,4.98 cm,5.00 cm,C,Least count,"Least count
+.
+Observed reading = MSR + (VSD × LC)
+= 5 cm + (8 × 0.01 cm)
+= 5.08 cm
+Corrected reading = Observed reading - Zero
+error
+= 5.08 cm – (+ 0.1 cm)
+= 4.98 cm",,No,No,,neet-2025-physics-q25
+Physics,Chapter classification pending,2025,"A parallel plate capacitor made of circular plates is 
+being charged such that the surface charge density 
+on its plates is increasing at a constant rate with 
+time. The magnetic field arising due to displacement 
+current is:",zero at all places,"constant between the plates and zero outside 
+the plates.","non-zero everywhere with maximum at the 
+imaginary cylindrical surface connecting 
+peripheries of the plates.",zero between the plates and non-zero outside.,C,Since A and,"Since A and 
+are constant, the desplacement
+current 
+ is constant and uniform between the
+plates.
+ 
+ | 
+ | 
+θ =
+−
+=
+90∘
+60∘
+30∘
+Horizontal equilibrium:  f =
+,
+Nw
+Vertical equilibrium.:  
+= W.
+Nf
+ l sin θ = W (l/2) cos θ   ⟹  
+Nw
+Nw
+=
+cot θ.
+W
+2
+=
+cot
+= 100 
+  N.
+Nw
+200
+2
+30∘
+3–
+√
+f =
+= 100
+ N
+Nw
+3–
+√
+ω =
+k/m
+−−
+−−
+√
+m(t)
+ω(t) ∝1/
+m
+−−
+√
+A(t)
+Δp =
+(surface‐tension law).
+2S
+r
+ρ
+≃Δp   ⟹  v(r) ∝
+     ⇒  v
+1
+2 v2
+S
+ρ r
+−−
+−
+√
+∝
+,   a = −.
+ra
+1
+2
+A v = −
+= −4π
+⟹  
+   =   
+dV
+dt
+r2 dr
+dt
+dr
+dt
+−
+ 
+ 
+.
+A
+4π S 1/2ρ−1/2 r−5/2
+dt =
+ 
+ 
+dr.
+4π
+A S −1/2ρ1/2 r5/2
+T =
+dt =
+ 
+dr
+∫
+R
+0
+4π
+A S −1/2ρ1/2 ∫
+R
+0
+r5/2
+∝
+.
+S −1/2A−1ρ1/2R7/2
+T ∝S αAβργRδ
+a = −
+,
+α = −
+,
+β = −1,
+γ =
+,
+1
+2
+1
+2
+1
+2
+δ =
+.
+7
+2
+LC = 1 MSD −1 VSD = 0.10 −
+× 0.10
+9
+10
+= 0.01 cm
+E =
+σ
+∈0
+= E. A = (
+). A
+ϕE
+σ
+∈0
+=
+(
+) =
+×
+[(
+) × A]
+Id
+∈0
+dϕ∈
+dt
+∈0
+d
+dt
+σ
+∈0
+=
+.
+.
+∈0
+A
+∈0
+dσ
+dt
+dσ
+dt
+Id
+
+NEET
+. Between the plates, I
+= 0
+Inside (r < R)
+So, B is zero at the center (r = 0) and increase
+linerly with r, reaching maximum at r = R
+Outside (r > R)
+(total displacement current)
+So, B decreases as 
+ outside the plate.
+Hence B is non-zero both inside and outside,
+rising to a maximum at r = R (the cylindrical
+surface through the rims) and then decreasing.
+non-zero 
+everywhere, 
+maximum 
+on 
+the
+imaginary cylinder joining the plate peripheries.",,No,No,,neet-2025-physics-q26
+Physics,Chapter classification pending,2025,"An unpolarized light beam travelling in air is 
+incident on a medium of refractive index 1.73 at 
+Brewster's angle. Then-","reflected light is completely polarized and the 
+angle of reflection is close to 60°","reflected light is partially polarized and the 
+angle of reflection is close to 30°.","both reflected and transmitted light are 
+perfectly polarized with angles of reflection 
+and refraction close to 60° and 30°, 
+respectively.","transmitted light is completely polarized with 
+angle of refraction close to 30°",A,.,".
+At Brewster’s angle:
+incidence = reflection ≈ 60° (air → medium).
+reflected beam is completely plane-polarised
+(electric field ⟂ plane of incidence).
+angle of refraction 
+ 
+ 
+(partially polarised) 
+So, reflected light is fully polarised and the angle
+of reflection is ~60°.",,No,No,,neet-2025-physics-q27
+Physics,Chapter classification pending,2025,"Two identical charged conducting spheres A and B 
+have their centres separated by a certain distance. 
+Charge on each sphere is q and the force of 
+repulsion between them is F. A third identical 
+uncharged conducting sphere is brought in contact 
+with sphere A first and then with B and finally 
+removed from both. New force of repulsion between 
+spheres A and B (Radii of A and B are negligible 
+compared to the distance of separation so that for 
+calculating force between them they can be 
+considered as point charges) is best given as:","3
+5
+F","2
+3
+F","2
+F","3
+8
+F 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",D,After each contact identical spheres share charge,"After each contact identical spheres share charge
+equally.
+1. When C touches A (q) → each gets 
+.
+.
+2. When C (q/2) touches B (q) → each gets 
+.
+Initial force 
+.",,No,No,,neet-2025-physics-q28
+Physics,Chapter classification pending,2025,"A container has two chambers of volumes V1 = 2 
+litres and V2 = 3 litres separated by a partition made 
+of a thermal insulator. The chambers contains n1 = 5 
+and n2 = 4 moles of ideal gas at pressures p1 = 1 atm 
+and p2 = 2 atm, respectively. When the partition is 
+removed, the mixture attains an equilibrium 
+pressure of:",1.3 atm,1.6 atm,1.4 atm,1.8 atm,B,Before mixing,"Before mixing
+Equilibrium pressure ≈ 1.6 atm.",,No,No,,neet-2025-physics-q29
+Physics,Chapter classification pending,2025,"A particle of mass m is moving around the origin 
+with a constant force F pulling it towards the origin. 
+If Bohr model is used to describe its motion, the 
+radius r of the nth orbit and the particle's speed v in 
+the orbit depend on n as","1/3
+1/3
+;
+r
+n
+v
+n
+
+","1/3
+2/3
+;
+r
+n
+v
+n
+
+","2/3
+1/3
+; v
+r
+n
+n
+
+","4/3
+1/3
+; 
+r
+n
+v
+n−
+
+",C,Centripetal balance with the constant inward,"Centripetal balance with the constant inward
+force 
+:
+Then 
+.",,No,No,,neet-2025-physics-q30
+Physics,Chapter classification pending,2025,"The radius of Martian orbit around the Sun is 
+ about 4 times the radius of the orbit of 
+ Mercury. The Martian year is 687 Earth days. 
+ Then which of the following is the length of 
+ I year on Mercury?",88 earth days,225 earth days,172 earth days,124 earth days,A,Kepler’s third law: ,"Kepler’s third law: 
+.
+ (nearest value 88
+days).",,No,No,,neet-2025-physics-q31
+Physics,Chapter classification pending,2025,"A body weight 48 N on the surface of the earth. The 
+gravitational force experienced by the body due to 
+the earth at a height equal to one-third the radius of 
+the earth from its surface is:",16 N,27 N,32 N,36 N,B,At height,"At height 
+ above Earth’s surface the
+distance from Earth’s centre is
+Gravitational force varies as the inverse square of
+this distance:
+ 
+ | 
+ | 
+∮B. dl =
+(
++
+)
+μ0 IC
+Id
+C
+∮B. dl = B. (2πr)
+=
+×
+Id(enclosed)
+Id
+r2
+R2
+B × 2πr =
+.
+× (
+)
+μ0 Id
+r2
+R2
+B = (
+) × r
+.
+μ0 Id
+2πr2
+∮B ⋅dl = B ⋅(2πr)
+=
+Id(enclosed)
+Id
+B × 2πr =
+.
+μ0 Id
+B = μ0Id
+2πr
+1
+r
+tan
+=
+/
+= 1.73 ⇒
+≈
+θB
+n2 n1
+θB
+60∘
+(
+) : −
+θr
++
+= 90º
+θB
+θr
+= 30º
+θr
+q/2
+= q/2,   
+= q/2
+QA
+QC
+3q
+4
+= 3q/4,   
+= 3q/4
+QB
+QC
+F = k
+/
+q2 r2
+=
+=
+(
+) (
+) =
+F ′
+kQAQB
+r2
+k
+r2
+q
+2
+3q
+4
+3
+8
+kq2
+r2
+=
+.
+3F
+8
+=
+=
+= 0.40 
+T1
+p1V1
+R
+n1
+1×2
+5R
+L-atm
+R
+=
+=
+= 1.50 
+T2
+p2V2
+R
+n2
+2×3
+4R
+L-atm
+R
+=
+=
+Tf
++
+n1T1
+n2T2
++
+n1
+n2
+5(0.40)+4(1.50)
+9
+= 0.888  L-atm
+R
+V = 2 + 3 = 5 L
+=
+=
+= 1.6 atm
+Pf
+nRTf
+V
+9(0.888 R)
+5
+F
+= F   ⟹  v =
+.
+mv2
+r
+ r
+F
+m
+−−
+−−
+√
+mvr = nh
+2π
+m(
+ 
+)r =
+    
+F/m
+−−
+−−
+√
+r1/2
+nh
+2π
+⇒    m
+  
+=
+     ⇒    
+∝n  
+F/m
+−−
+−−
+√
+r3/2
+nh
+2π
+r3/2
+⟹  
+.
+r ∝n2/3
+v ∝
+∝
+r
+√
+n1/3
+∝
+T 2
+r3
+=
+= (4
+= 64  
+(
+)
+TMars
+TMercury
+2
+(
+)
+rMars
+rMercury
+3
+)3
+⟹  
+=
+.
+TMercury
+TMars
+8
+= 687/8 ≈86 days
+TMercury
+h = R
+3
+r = R + h = R +
+=
+.
+R
+3
+4R
+3
+
+NEET",,No,No,,neet-2025-physics-q32
+Physics,Chapter classification pending,2025,"A wire of resistance R is cut into 8 equal pieces. 
+From these pieces two equivalent resistances are 
+made by adding four of these together in parallel. 
+Then these two sets are added in series. The net 
+effective resistance of the combination is:","64
+R","32
+R","16
+R","8
+R",C,Each small piece:,"Each small piece: 
+.
+Parallel of 4 pieces
+Two such 
+ are then in series",,No,No,,neet-2025-physics-q33
+Physics,Chapter classification pending,2025,"De-Broglie wavelength of an electron orbiting 
+ in the n = 2 state of hydrogen atom is close to 
+ (Given Bohr radius = 0.052 nm)",0.067 nm,0.67 nm,1.67 nm,2.67 nm,B,with,"with 
+.
+:
+Answer ≈ 0.67 nm.",,No,No,,neet-2025-physics-q34
+Physics,Chapter classification pending,2025,"An electric dipole with dipole moment 5 × 10–6 Cm 
+is aligned with the direction of a uniform electric 
+field of magnitude 4 × 105 N/C. The dipole is then 
+rotated through an angle of 60° with respect to the 
+electric field. The change in the potential energy of 
+the dipole is:",0.8 J,1.0 J,1.2 J,1.5 J,B,Potential energy of a dipole:,"Potential energy of a dipole: 
+.
+initially (
+) 
+after rotation by",,No,No,,neet-2025-physics-q35
+Physics,Chapter classification pending,2025,"A constant voltage of 50 V is maintained 
+ between the points A and B of the circuit shown in 
+the figure. The current through the branch CD of the 
+circuit is:",1.5 A,2.0 A,2.5 A,3.0 A,B,"Consider loop ACDEA,","Consider loop ACDEA, 
+Consider loop CBFDC,
+From (1)
+i = 3i ...(1)
+Consider loop EDFGH,
+–3i – 4 (i + i ) + 50 = 0
+50= 7i + 4i
+50= 7(3i ) + 4i
+i = 2 A",,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 6; diagram/visual options are not fully represented in extracted text.",neet-2025-physics-q36
+Physics,Chapter classification pending,2025,"A photon and an electron (mass m) have the same 
+energy E. The ratio (
+)
+photon
+electron
+λ
+/λ
+ of their de 
+Broglie wavelengths is (c is the speed of light)","/ 2
+E
+m","2
+c
+mE","2m
+c
+E","1
+/ 2
+E
+m
+c
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",C,Photon: ,"Photon: 
+Electron (non-relativistic):",,No,No,,neet-2025-physics-q37
+Physics,Chapter classification pending,2025,"Which of the following options represent the 
+ variation of photoelectric current with property 
+ of light shown on the x-axis?",A only,A and C,A and D,B and D,A,Photoelectric current depends on intensity of,"Photoelectric current depends on intensity of
+light as given
+photoelectric current 
+ intensity of light (for
+prequency of light above threshold frequencey).",,No,No,,neet-2025-physics-q38
+Physics,Chapter classification pending,2025,"A sphere of radius R is cut from a larger solid 
+ sphere or radius 2R as shown in the figure. The 
+ ratio of the moment of inertia of the smaller sphere 
+to that of the rest part of the sphere about the Y-axis 
+is:","7
+8","7
+40","7
+57","7
+64",C,Small cut sphere,"Small cut sphere 
+.
+Large sphere 
+.
+Remaining mass 
+.
+Moments of inertia about Y-axis:
+Large sphere (axis through its centre):
+.
+Small sphere: centre is at distance 
+from Y-axis.
+.
+Remaining portion:
+.",,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 7; diagram/visual options are not fully represented in extracted text.",neet-2025-physics-q39
+Physics,Chapter classification pending,2025,"A full wave rectifier circuit with diodes (D1) and 
+(D2) is shown in the figure. If input supply voltage 
+Vin = 220sin (
+)
+100πt volt, then at t = 15 m sec","D1 is forward biased, D2 is reverse biased","D1 is reverse biased, D2 is forward biased",D1 and D2 both are forward biased,D1 and D2 both are reverse biased,B,At,"At 
+,
+Negative half-cycle ⇒ the upper end of the
+secondary is −, the lower end is +.
+ 
+ | 
+ | 
+F = 48 ×
+= 48
+= 48 ×
+(
+)
+R
+4R
+3
+2
+( )
+3
+4
+2
+9
+16
+= 27N.
+= R/8
+Rpiece
+=
+=
+.
+Rp
+R/8
+4
+R
+32
+Rp
+=
++
+=
++
+=
+.
+Rnet
+Rp
+Rp
+R
+32
+R
+32
+R
+16
+=
+rn
+n2a0
+= 0.052  nm
+a0
+= 4
+= 4(0.052) = 0.208  nm.
+r2
+a0
+2π
+= nλ
+rn
+λ =
+=
+  nm ≈0.65  nm.
+2πr2
+n
+2π(0.208)
+2
+U = −pE cos θ
+=
+θi
+0∘
+= −pE
+Ui
+60∘
+= −pE cos
+= −pE
+Uf
+60∘
+1
+2
+ΔU =
+−
+= −pE −(−pE) =
+pE
+Uf
+Ui
+1
+2
+1
+2
+p = 5 ×
+ C-m,   E = 4 ×
+ 
+10−6
+105 N C−1
+ΔU =
+=
+= 1.0 J
+pE
+2
+(5×
+)(4×
+)
+10−6
+105
+2
+= 3           ...(1)
+i1
+i2
+3
++ 2
+−
+= 0        ...(2)
+i3
+i2
+i1
+2
+3
+2
+2
+3
+2
+3
+3
+3
+3
+E = hc/
+   ⇒  
+=
+λγ
+λγ
+hc
+E
+E =
+/2m   ⇒  p =
+,   
+=
+p2
+2mE
+−−
+−−
+√
+λe
+h
+p
+=
+h
+2mE
+−−
+−−
+√
+=
+= c
+λγ
+λe
+hc/E
+ h/
+2mE
+−−
+−−
+√
+2m
+E
+−−
+−−
+√
+∝
+=
+π
+ρ
+ms
+4
+3 R3
+M =
+π(2R
+ρ = 8
+4
+3
+)3
+ms
+= 8
+−
+= 7
+mr
+ms
+ms
+ms
+=
+M(2R
+=
+IL
+2
+5
+)2
+64
+5 msR2
+d = R
+=
++
+=
++
+Is
+2
+5msR2
+msd2
+2
+5msR2
+msR2
+= 7
+5msR2
+=
+−
+= (
+−
+)
+Ir
+IL
+Is
+64
+5
+7
+5 msR2
+= 57
+5 msR2
+=
+=
+.
+Is
+Ir
+7
+5
+57
+5
+7
+57
+t = 15 ms
+= 220 sin(100πt) = 220 sin
+Vin
+(100π × 0.015) = 220 sin(1.5π) = −220 V
+
+NEET
+: P type at −ve, N type (0 V) → reverse
+biased
+: P type at +ve, N type (0 V) → forward
+biased
+ 
+ reverse biased, 
+ forward biased.",,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 7; diagram/visual options are not fully represented in extracted text.",neet-2025-physics-q40
+Physics,Chapter classification pending,2025,"Two gases A and B are filled at the same pressure in 
+separate cylinders with movable pistons of radius rA 
+and rB, respectively. On supplying an equal amount 
+of heat to both the systems reversibly under constant 
+pressure, the pistons of gas A and B are displaced by 
+16 cm and 9 cm, respectively. If the change in their 
+internal energy is the same, then the ratio rA/ rB is 
+equal to","4
+3","3
+4","2
+3","3
+2",B,Equal heats at constant pressure give equal,"Equal heats at constant pressure give equal
+internal energy changes:
+With a movable piston, 
+.",,No,No,,neet-2025-physics-q41
+Physics,Chapter classification pending,2025,"A physical quantity P is related to four observations 
+a, b, c and d as follows: 
+ 
+3 2 /
+=
+P
+a b
+c d 
+ 
+The percentage errors of measurement in a, b, c and 
+d are 1%, 3%, 2%, and 4% respectively. The 
+percentage error in the quantity P is",10%,2%,13%,15%,C,Relative (percentage) error adds with the,"Relative (percentage) error adds with the
+absolute value of the exponents:",,No,No,,neet-2025-physics-q42
+Physics,Chapter classification pending,2025,"The intensity of transmitted light when a polaroid 
+sheet, placed between two crossed polarization at 
+22.5° from the polarization axis of one of the 
+polaroid, is (I0 is the intensity or polarised light after 
+passing through the first polaroid):","0
+2
+I","0
+4
+I","0
+8
+I","0
+16
+I",C,First polaroid → polarised light,"First polaroid → polarised light 
+.
+Middle sheet at 
+ to this axis:
+.
+Second polaroid is crossed with the first, hence
+ from the sheet’s axis:
+.
+Transmitted intensity = 
+.",,No,No,,neet-2025-physics-q43
+Physics,Chapter classification pending,2025,"Two identical point masses P and Q, suspended 
+from two separate massless springs of spring 
+constants k1 and k2 respectively, oscillate vertically. 
+If their maximum speeds are the same, the ratio 
+(AQ/AP) of the amplitude AQ of mass Q to the 
+amplitude AP of mass P is:","2
+1
+k
+k","1
+2
+k
+k","2
+1
+k
+k","1
+2
+k
+k",D,Maximum speed in SHM:,"Maximum speed in SHM:
+.
+Equal masses 
+; equal 
+:",,No,No,,neet-2025-physics-q44
+Physics,Chapter classification pending,2025,"A pipe open at both ends has a fundamental 
+frequency f in air. The pipe is now dipped vertically 
+in a water drum to half of its length. The 
+fundamental frequency of the air column is now 
+equal to:","2
+f",f,"3
+2
+f","2f 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",B,"Initial pipe: open–open, length","Initial pipe: open–open, length 
+Half-submerged → the air column has length
+ now with the water surface acting as a
+closed end ⇒ open–closed pipe.
+New fundamental frequency:
+Fundamental frequency remains .",,No,No,,neet-2025-physics-q45
+Chemistry,Chapter classification pending,2025,"The ratio of the wavelengths of the light absorbed 
+by 
+a 
+Hydrogen 
+atom 
+when 
+it 
+undergoes 
+n = 2 → n = 3 and n = 4 → n = 6 transitions, 
+respectively, is","1
+36","1
+16","1
+9","1
+4",D,"For hydrogen,","For hydrogen, 
+. Absorbed photon energy is
+. Thus
+2 → 3: 
+;  4 → 6:
+.
+Since 
+,
+. Hence option 4 is
+the correct answer.",,No,No,,neet-2025-chemistry-q46
+Chemistry,Chapter classification pending,2025,"Which of the following statements are true? 
+ 
+A. Unlike Ga that has a very high melting point, 
+Cs has a very low melting point. 
+ 
+B. On Pauling scale, the electronegativity values 
+of N and Cl are not the same. 
+ 
+C. Ar, K+, Cl–, Ca2+ and S2– are all isoelectronic 
+species. 
+ 
+D. The correct order of the first ionization 
+enthalpies of Na, Mg, Al, and Si 
+ 
+ 
+is Si > A > Mg > Na. 
+ 
+E. 
+The atomic radius of Cs is greater than that of 
+Li and Rb. 
+ 
+Choose the correct answer from the options given 
+below:","A, B and E only",C and E only,C and D only,"A, C and E only",B,"Electronegativity of N and Cl is equal (3.0, so B","Electronegativity of N and Cl is equal (3.0, so B
+false.
+Gallium melts at 29.8 °C, close to Cs 28.5 °C; A
+false.
+Ar, K⁺, Cl⁻, Ca²⁺, S²⁻ all have 18 e⁻, hence C true.
+radius Cs > Rb > Li; E true.
+First‑IE trend is Si > Mg > Al > Na, so D false.",,No,No,,neet-2025-chemistry-q47
+Chemistry,Chapter classification pending,2025,"Match List-I with List-II. 
+List-I 
+(Ion) 
+List-II 
+(Group Number in Cation 
+Analysis) 
+A. 
+Co2+ 
+I. 
+Group-I 
+B. 
+Mg2+ 
+II. 
+Group-III 
+C. 
+Pb2+ 
+III. 
+Group-IV 
+D. 
+A3+ 
+IV. 
+Group-VI 
+ 
+Choose the correct answer from the options given 
+below:","A-III, 
+B-IV, 
+C-II, 
+D-I","A-III, 
+B-IV, 
+C-I, 
+D-II","A-III, 
+B-II, 
+C-IV, 
+D-I","A-III, 
+B-II, 
+C-I, 
+D-IV",B,Group number in cation analysis,"Group number in cation analysis
+Grou
+p I
+Pb
+Grou
+p III
+Al ,
+Fe
+Grou
+p IV
+Cu ,
+Ni ,
+Zn
+Grou
+p VI
+Mg",,No,No,,neet-2025-chemistry-q48
+Chemistry,Chapter classification pending,2025,"Predict the major product 'P' in the following 
+sequence of reactions-",,,,,A,Diagram-dependent question; explanation flagged for visual verification,The question includes a reaction/structure/diagram that is not fully represented in the extracted text. The printed answer key gives option(s) A. Refer to the original PDF page 8 for the visual question. This explanation is flagged for diagram-based manual verification.,,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 8; diagram/visual options are not fully represented in extracted text.",neet-2025-chemistry-q49
+Chemistry,Chapter classification pending,2025,"Energy and radius of first Bohr orbit of He+ and Li2+ 
+are [Given RH = 2.18×10–18 J, a0 = 52.9 pm]","En (Li2+) = –19.62 × 10–18 J: 
+ 
+ 
+rn (Li2+) = 17.6 pm 
+ 
+ 
+En (He+) = –8.72× 10–18 J; 
+ 
+ 
+rn (He+) = 26.4 pm","En (Li2+) = –8.72 × 10–18 J; 
+ 
+ 
+rn (Li2+) = 26.4 pm 
+ 
+ 
+En (He+) = –19.62 × 10–18 J: 
+ 
+ 
+rn (He+) = 17.6 pm","En (Li2+) = –19.62 × 10–16 J; 
+ 
+ 
+rn (Li2+) = 17.6 pm 
+ 
+ 
+En (He+) = –8.72 × 10–16 J: 
+ 
+ 
+rn (He+) = 26.4 pm","En (Li2+) = –8.72 × 10–16 J; 
+ 
+ 
+rn (Li2+) = 17.6 pm 
+ 
+ 
+En (He2+) = –19.62 × 10–16 J: 
+ 
+ 
+rn (He+) = 17.6 pm",A,"For hydrogen‑like ions,","For hydrogen‑like ions,
+total energy
+ and
+orbit radius
+For 
+, He⁺ 
+ gives
+ J and 
+ pm,
+while Li²⁺ 
+ gives
+ J and 
+ pm.",,No,No,,neet-2025-chemistry-q50
+Chemistry,Chapter classification pending,2025,"Which of the following are paramagnetic? 
+ 
+A. [NiCl4]2– 
+B. Ni(CO)4 
+ 
+C. [Ni(CN)4]2– 
+D. [Ni(H2O)6]2+ 
+ 
+E. 
+Ni (PPh3)4 
+ 
+ Choose the correct answer from the options given 
+below:",A and C only,B and E only,A and D only,"A, D and E only 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",C,Cl⁻ and H₂O are weak‑field; Ni²⁺ (d⁸) therefore,"Cl⁻ and H₂O are weak‑field; Ni²⁺ (d⁸) therefore
+remains high‑spin: [NiCl₄]²⁻ is tetrahedral,
+[Ni(H₂O)₆]²⁺ octahedral, each retaining two
+unpaired electrons and hence paramagnetic. CO
+and PPh₃ give Ni(0) d¹⁰ (Ni(CO)₄, Ni(PPh₃)₄) ⇒
+diamagnetic. Strong‑field CN⁻ forces
+square‑planar low‑spin d⁸ in [Ni(CN)₄]²⁻, also
+diamagnetic. Thus only A and D are clearly
+paramagnetic.",,No,No,,neet-2025-chemistry-q51
+Chemistry,Chapter classification pending,2025,"Given below are two statements: 
+ 
+Statement I: Like nitrogen that can form ammonia, 
+arsenic can form arsine. 
+ 
+Statement II: Antimony cannot form antimony 
+pentoxide. 
+ 
+In the light of the above statements, choose the most 
+appropriate answer from the options given below:",Both Statement I and Statement II are correct.,"Both Statement I and Statement II are 
+incorrect.","Statement I is correct but Statement II is 
+incorrect.","Statement I is incorrect but Statement II is 
+correct.",C,All the elements of group 15 form hybrides of,"All the elements of group 15 form hybrides of
+the type EH where E=N, P, As, Sb or Br.
+All the elements of group-15 form two type of
+oxides:",,No,No,,neet-2025-chemistry-q52
+Chemistry,Chapter classification pending,2025,"Which 
+among 
+the 
+following 
+electronic 
+configurations belong to main group elements? 
+ 
+A. [Ne]3s1 
+B. [Ar]3d3 4s2 
+ 
+C. [Kr]4d105s25p5 
+D. [Ar]3d104s1 
+ 
+E. 
+[Rn]5f06d27s2 
+ 
+ Choose the correct answer from the options given 
+below:",B and E only,A and C only,D and E only,"A, C and D only",B,Main group = elements whose valence shell,"Main group = elements whose valence shell
+involves only s or p subshells (Groups 1 – 2, 13 –
+ 18). Configuration A ([Ne] 3s¹) corresponds to Na,
+an s‑block metal; configuration C
+([Kr] 4d¹⁰ 5s² 5p⁵) is I, a p‑block halogen.
+Configurations B and D possess 3d electrons,
+and E (Th) has 6d/5f involvement, so none are
+main‑group. Therefore the only main‑group
+configurations listed are A and C, making
+Option 2 the correct choice.",,No,No,,neet-2025-chemistry-q53
+Chemistry,Chapter classification pending,2025,"Dalton's Atomic theory could not explain which of 
+the following?",Law of conservation of mass,Law of constant proportion,Law of multiple proportion,Law of gaseous volume,D,Dalton's theory could explain the laws of,"Dalton's theory could explain the laws of
+chemical combinations. However, it could not
+explain the laws of gaseous volumes.",,No,No,,neet-2025-chemistry-q54
+Chemistry,Chapter classification pending,2025,"Consider the following compounds: 
+ 
+KO2, H2O2 and H2SO4 
+ 
+The oxidation states of the underlined elements in 
+them are, respectively,","+1, –1, and +6","+2, –2, and +6","+1, –2, and +4","+4, –4, and +6",A,In KO₂ the superoxide ion O₂⁻ carries an overall –,"In KO₂ the superoxide ion O₂⁻ carries an overall –
+1 charge; potassium therefore shows a +1
+oxidation state. Hydrogen peroxide has the
+peroxide linkage O₂²⁻, so each oxygen is –1. For
+neutral H₂SO₄, 2(+1) + S + 4(–2)=0; solving gives
+sulphur an oxidation state of +6.",,No,No,,neet-2025-chemistry-q55
+Chemistry,Chapter classification pending,2025,"If the half-life (t1/2) for a first order reaction is 
+1 minute, then the time required for 99.9% 
+completion of the reaction is closet to:",2 minutes,4 minutes,5 minutes,10 minutes,D,First-order reaction half-life,"1. A half-life of 1 minute means the amount of reactant becomes half after every minute.
+2. After 1 minute, 50% remains; after 2 minutes, 25%; after 3 minutes, 12.5%.
+3. For 99.9% completion, only 0.1% remains. That is 0.001 of the original amount.
+4. For a first-order reaction, t = t½ × log₂(initial/final) = 1 × log₂(1000).
+5. log₂(1000) is approximately 9.97, so the time is about 10 minutes. Option 4 is correct.",Using 99.9% as the fraction remaining. Only 0.1% remains after 99.9% completion.,No,No,,neet-2025-chemistry-q56
+Chemistry,Chapter classification pending,2025,"The correct order of the wavelength of light 
+absorbed by the following complexes is, 
+ 
+ A. [Co(NH3)6]3+ 
+B. [Co(CN)6]3– 
+ 
+C. [Cu(H2O)4]2+ 
+D. [Ti(H2O)6]3+ 
+ 
+Choose the correct answer from the options given 
+below:",B < D < A < C,B < A < D < C,C < D < A < B,C < A < D < B,B,The crystal field splitting,"The crystal field splitting 
+, depends upon the
+field produced by the ligand and charge on the
+metal ion.
+Ligand can be arranged in the increasing field
+strength 
+ as given below:
+A higher charge on the metal ion leads to a large
+splitting and a higher 
+.
+Sequence of wavelength
+B < A < D < C",,No,No,,neet-2025-chemistry-q57
+Chemistry,Chapter classification pending,2025,"Which one of the following compounds can exist as 
+cis-trans isomers?",Pent-1-ene,2-Methylhex-2-ene,"1,1-Dimethylcyclopropane",1.2-Dimethylcyclohexane,D,Geometric,"Geometric 
+(cis-trans) 
+isomerism 
+requires
+restricted rotation and two different substituents
+on each stereogenic centre. Pent-1-ene and 2-
+methylhex-2-ene possess identical groups on one
+carbon. 1,1-Dimethylcyclopropane holds both
+methyls 
+on 
+the 
+same 
+carbon. 
+In 
+1,2-
+Dimethylcyclohexane C-1 and C-2 can occupy the
+same or opposite faces, producing distinct cis-
+and trans-isomers.",,No,No,,neet-2025-chemistry-q58
+Chemistry,Chapter classification pending,2025,"Phosphoric acid ionizes in three steps with their 
+ionization constant values 
+1
+2
+a
+a
+K ,K
+and 
+3
+a
+K
+, 
+respectively, while K is the overall ionization 
+constant. Which of the following statements are 
+true? 
+ 
+A. 
+1
+2
+3
+a
+a
+a
+log K
+logK
+logK
+logK
+=
++
++
+ 
+ 
+B. H3PO4 is stronger acid than 
+–
+2
+4
+H PO
+ and 
+2–
+4
+HPO
+. 
+ 
+C. 
+1
+2
+3
+a
+a
+a
+K
+K
+K
+>
+>
+ 
+ 
+D. 
+3
+2
+1
+a
+a
+a
+K
+K
+K
+2
++
+=
+ 
+ 
+Choose the correct answer from the options given 
+below:",A and B only,A and C only,"B, C and D only (4) A, B and C only",,D,(A),"(A) 
+ 
+ | 
+ | 
+= −
+ 
+/
+En
+RH Z2 n2
+=
+ 
+/Z
+rn
+a0 n2
+n = 1
+(Z = 2)
+E = −8.72  ×  10‑18
+r = 26.4
+(Z = 3)
+E = −19.62  ×  10‑18
+r = 17.6
+3
+ and 
+E2O3
+E2O5
+Kt = 2. 303 log
+a
+a−x
+× t = 2. 303 log
+0.693
+t1/2
+100
+100−99.9
+× t = 2. 303 log
+0.693
+1
+100
+0.1
+t =
+log
+2.303
+0.693
+103
+t =
+× 3 log 10
+2.303
+0.693
+t = 10 min
+Δ0
+Δ0
+>
+>
+O
+CN−
+NH3
+H2
+Δ0
+>
+>
+(Order   of  
+)
+Co3+
+Ti3+
+Cu2+
+Δ0
+λ absorbed ∝
+1
+Δ0
+P
+ 
+H3 O4 ⇌
+−H⊕
+H2 PO−
+4
+Ka1
+P
+ 
+H2 O4 ⇌
+−H+
+HPO2−
+4
+Ka2
+HP
+ 
+O2−
+4
+⇌
+−H+
+PO3−
+4
+Ka3
+P
+3
++
+ K
+H3 O4⇌H+
+PO3−
+4
+¯
+¯
+¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯¯
+K =
+×
+×
+Ka1
+Ka2
+Ka3
+logK =
++
++
+logKa1
+logKa2
+logKa3
+
+NEET
+(B) Yes, H PO is a stronger acid than both 
+ and 
+ as acidic strength
+decreases as you remove hydrogen from 
+ has three potential hydrogen
+ions to donate.
+(C) In H PO , Ka is greater than Ka and ka is
+greater than Ka because it becomes increasingly
+difficult to remove a proton from negatively
+charged ion Hence, A, B and C are correct.",,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 9; diagram/visual options are not fully represented in extracted text.",neet-2025-chemistry-q59
+Chemistry,Chapter classification pending,2025,"Which one of the following reactions does NOT 
+give benzene as the product?",,,,"NEET (UG)-2025 [Code – 45] 
+ENGLISH",D,(1),"(1) 
+(2) 
+(3) 
+(4)",,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 9; diagram/visual options are not fully represented in extracted text.",neet-2025-chemistry-q60
+Chemistry,Chapter classification pending,2025,"If the molar conductivity (
+)
+m
+Λ
+ of a 0.050 mol L–1 
+solution of a monobasic weak acid is 90 S cm2 mol–1, 
+its extent (degree) of dissociation will be 
+ 
+[Assume 
+°
++
+Λ = 349.6 S cm2 mol–1 and 
+ 
+–
+°
+Λ = 50.4 S cm2 mol–1]",0.115,0.125,0.225,0.215,C,"For weak electrolytes, degree of dissociation =","For weak electrolytes, degree of dissociation = 
+. The limiting molar conductivity of the
+monobasic acid is 
+ = 349.6 +
+50.4 = 400.0 Scm mol
+. With observed 
+ at 0.050 M",,No,No,,neet-2025-chemistry-q61
+Chemistry,Chapter classification pending,2025,"Given below are two statements: 
+ 
+Statement I: A hypothetical diatomic molecule 
+with bond order zero is quite stable. 
+ 
+Statement II: As bond order increases, the bond 
+length increases. 
+ 
+In the light of the above statements, chose the most 
+appropriate answer from the options given below:",Both statement I and Statement II are true,Both statement I and Statement II are false,Statement I is true but Statement II is false,Statement I is true but Statement II is true,B,A stable moleucle can not have zero bond order.,"A stable moleucle can not have zero bond order.
+A bond order of zero indicates that the molecule
+does not exist hence statement 1 is false.
+As bond order increases, bond length decreases
+because bond length and bond order are
+inversely related. Hence statement 2 is also false.",,No,No,,neet-2025-chemistry-q62
+Chemistry,Chapter classification pending,2025,"Out of the following complex compounds, which of 
+the compound will be having the minimum 
+conductance is solution?","[
+]
+3 3
+3
+Co(NH ) Cl","[
+]
+3 4
+2
+Co(NH ) Cl","[
+]
+3 6
+3
+Co(NH )
+Cl","[
+]
+3 5
+Co(NH ) Cl Cl","A, B (multiple correct)",Since conductance is directly proportional to the,"Since conductance is directly proportional to the
+number of ions, the compound that produces the
+least number of ions will have the minimum
+conductance. Option 1 and 2 forms an overall
+neutral complex: no counte ions are released in
+water. So these will contain minimum
+conductance in solution.",,No,No,,neet-2025-chemistry-q63
+Chemistry,Chapter classification pending,2025,"Match the List-I with List-II. 
+List-I 
+List-II 
+A. 
+XeO3 
+I. 
+sp3d; linear 
+B. 
+XeF2 
+II. 
+sp3; pyramidal 
+C. 
+XeOF4 
+III. 
+sp3d3: 
+distorted 
+octahedral 
+D. 
+XeF6 
+IV. sp3d2; 
+square 
+pyramidal 
+ 
+Choose the correct answer from the options given 
+below.","A-II, 
+B-I, 
+C-IV, D-III","A-II, 
+B-I, 
+C-III, D-IV","A-IV, 
+B-II, 
+C-III, D-I","A-IV, 
+B-II, 
+C-I, 
+D-III",A,XeO,"XeO
+sp , pyramidal
+XeF
+sp d, linear
+XeOF
+sp d , square
+pyramidal
+XeF
+sp d , distorted
+octahedral",,No,No,,neet-2025-chemistry-q64
+Chemistry,Chapter classification pending,2025,"C(s) + 2H2(g) → CH4(g); ∆H= –74.8 kJ mol–1 
+Which of the following diagrams gives an accurate 
+representation of the above reaction? 
+ 
+[R → reactants; P → products]",,,,,A,Formation of CH₄ from graphite and H₂ is an,"Formation of CH₄ from graphite and H₂ is an
+exothermic reaction (ΔH = –74.8 kJ mol⁻¹).
+Therefore products must lie 74.8 kJ below
+reactants; the energy diagram should display an
+activation‑energy peak and then a lower product
+plateau, with a downward vertical arrow labelled
+74.8 kJ connecting reactants to products. Only
+diagram 1 depicts all these features accurately.",,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 10; diagram/visual options are not fully represented in extracted text.",neet-2025-chemistry-q65
+Chemistry,Chapter classification pending,2025,"Match the List-I with List-II. 
+List-I 
+(Example) 
+List-II 
+(Type of Solution) 
+A. 
+Humidity 
+I. 
+Solid in solid 
+B. 
+Alloys 
+II. 
+Liquid in gas 
+C. 
+Amalgams 
+III. 
+Solid in gas 
+D. 
+Smoke 
+IV. Liquid in solid 
+ 
+Choose the correct answer from the options given 
+below.","A-II, 
+B-IV, 
+C-I, 
+D-III","A-II, 
+B-I, 
+C-IV, D-III","A-III, 
+B-I, 
+C-IV, D-II","A-III, 
+B-II, 
+C-I, 
+D-IV",B,"Humidity is water vapour in air, a liquid‑in‑gas","Humidity is water vapour in air, a liquid‑in‑gas
+system. Alloys are homogeneous metallic
+mixtures, classified as solid‑in‑solid solutions.
+Amalgams contain liquid mercury dissolved in a
+solid metal, giving liquid‑in‑solid dispersions.
+Smoke comprises fine solid particles suspended
+in air, hence solid‑in‑gas. Thus the correct
+sequence is A‑II, B‑I, C‑IV, D‑III.",,No,No,,neet-2025-chemistry-q66
+Chemistry,Chapter classification pending,2025,"The correct order of decreasing basic strength of the 
+given amines is:","N-methylaniline > benzenamine > ethanamine 
+> N-ethylethanamine","N-ethylethanamine 
+> 
+ethanamine 
+> 
+benzenamine > N-methylaniline","N-ethylethanamine > 
+ethanamine 
+> 
+N-
+methylaniline > benzenamine","benzenamine > ethanamine > N-methylaniline 
+> N-ethylethanamine 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",C,Aliphatic amines are stronger bases than,"Aliphatic amines are stronger bases than
+aromatic amines because the lone pair on N is
+localised. Among aliphatic amines, greater +I and
+hyperconjugation raise electron density:
+secondary (‑N(Et)₂) > primary (‑NHEt). In anilines,
+conjugation with the benzene ring withdraws
+electron density; a methyl group slightly offsets
+this, so N‑methylaniline > aniline. Thus
+N‑ethylethanamine > ethanamine > N‑methylanilin
+e > benzenamine.",,No,No,,neet-2025-chemistry-q67
+Chemistry,Chapter classification pending,2025,"Among the following, choose the ones with equal 
+number of atoms. 
+ 
+A. 212 g of Na2CO3 (s) [molar mass = 106 g] 
+ 
+B. 248 g of Na2O (s) [molar mass = 62 g] 
+ 
+C. 240 g of NaOH (s) [molar mass = 40 g] 
+ 
+D. 12 g of H2(g) [molar mass = 2 g] 
+ 
+E. 
+220 g of CO2(g) [molar mass = 44 g] 
+ 
+Choose the correct answer from the options given 
+below:","A, B, and C only","A, B, and D only","B, C, and D only","B, D, and E only",B,Moles present: Na₂CO₃ = 212 ÷ 106  = 2 mol;,"Moles present: Na₂CO₃ = 212 ÷ 106  = 2 mol;
+Na₂O = 248 ÷ 62 = 4 mol; NaOH = 240 ÷ 40 = 6 mol;
+H₂ = 12 ÷ 2  = 6 mol; CO₂ = 220 ÷ 44  = 5 mol.
+Total atoms = moles × N × atomicity
+Na₂CO₃ → 2 mol × 6 = 12 N ;
+Na₂O → 4 mol × 3 = 12 N ; H₂ → 6 mol × 2 = 12 N ;
+NaOH 
+ 6 mol × 3 = 18 N ; CO 
+ 5 mol × 3 =
+15 N
+ 
+ | 
+ | 
+3
+4
+H2 PO−
+4
+HPO2−
+4
+.
+H3 PO4 H3 PO4
+3
+4
+1
+2
+2
+3
+α
+/
+Λm Λ0m
+=
++
+Λ0m
+Λ0
++
+Λ0
+−
+2
+–2
+= 90 S 
+ 
+Λm
+cm2 mol−1
+α =
+= 0. 225
+90
+400
+3
+3
+2
+3
+4
+3
+2
+6
+3
+3
+A
+A
+A
+A
+→
+A
+2 →
+A
+
+NEET
+Thus A, B and D contain equal numbers of atoms.",,No,No,,neet-2025-chemistry-q68
+Chemistry,Chapter classification pending,2025,"Match the List-I with List-II. 
+List-I 
+(Name of Vitamin) 
+List-II 
+(Deficiency disease) 
+A. 
+Vitamin B12 
+I. 
+Cheilosis 
+B. 
+Vitamin D 
+II. 
+Convulsions 
+C. 
+Vitamin B2 
+III. 
+Rickets 
+D. 
+Vitamin B6 
+.IV. Pernicious anaemia 
+ 
+Choose the correct answer from the options given 
+below.","A-I, 
+B-III, 
+C-II, 
+D-IV","A-IV, 
+B-III, 
+C-I, 
+D-II","A-II, 
+B-III, 
+C-I, 
+D-IV","A-IV, 
+B-III, 
+C-II, 
+D-I",B,Vitamin B₁₂ deficiency causes pernicious anaemia;,"Vitamin B₁₂ deficiency causes pernicious anaemia;
+vitamin D deficiency causes rickets; riboflavin (B₂)
+shortage produces cheilosis; pyridoxine (B₆)
+deficiency leads to convulsions.",,No,No,,neet-2025-chemistry-q69
+Chemistry,Chapter classification pending,2025,"The correct order of decreasing acidity of the 
+following aliphatic acids is:","(CH3)3CCOOH > (CH3)2CHCOOH > CH3COOH 
+> HCOOH","CH3COOH > (CH3)2CHCOOH > (CH3)3CCOOH 
+> HCOOH","HCOOH > CH3COOH > (CH3)2CHCOOH > 
+(CH3)3CCOOH","HCOOH > (CH3)3CCOOH > (CH3)2CHCOOH 
+> CH3COOH",C,Alkyl groups exert a +I effect that destabilises the,"Alkyl groups exert a +I effect that destabilises the
+carboxylate anion, lowering acidity. Formic acid
+(no alkyl) is strongest, followed by acetic acid
+(one CH₃). Isobutyric acid bears two methyl
+groups, pivalic acid three, giving progressively
+weaker acids. Hence the order is
+HCOOH > CH₃COOH > (CH₃)₂CHCOOH
+ > (CH₃)₃CCOOH.",,No,No,,neet-2025-chemistry-q70
+Chemistry,Chapter classification pending,2025,"Given below are two statements; 
+ 
+Statement I: Ferromagnetism is considered as an 
+extreme form of paramagnetism. 
+ 
+Statement II: The number of unpaired electrons in 
+a Cr2+ ion (Z=24) is the same as that of a Nd3+ ion 
+(Z= 60). 
+ 
+In the light of the above statements, choose the 
+correct answer from the options given below:",Both Statement I and Statement II are true,Both Statement I and Statement II are false,Statement I is true but Statement II is false,Statement I is false but Statement II is true,C,Ferromagnetism arises when unpaired spins align,"Ferromagnetism arises when unpaired spins align
+parallel throughout a solid and it is an extreme
+form of paramagnetism, so Statement I is correct.
+Cr²⁺ has configuration [Ar] 3d⁴ with four unpaired
+electrons, while Nd³⁺ is [Xe] 4f³ with three
+unpaired electrons, so their counts differ;
+Statement II is incorrect.",,No,No,,neet-2025-chemistry-q71
+Chemistry,Chapter classification pending,2025,"Match the List-I with List-II. 
+List-I 
+(Mixture) 
+List-II 
+(Method of Separation) 
+A. 
+CHCl3 
++ 
+C6H5NH2 
+I. 
+Distillation under 
+reduced pressure 
+B. 
+Crude oil in 
+petroleum 
+industry 
+II. 
+Steam distillation 
+C. 
+Glycerol from 
+spent-lye 
+III. 
+Fractional 
+distillation 
+D. 
+Aniline-water 
+IV. 
+Simple distillation 
+ 
+Choose the correct answer from the options given 
+below.","A-IV, 
+B-III, 
+C-I, 
+D-II","A-IV, 
+B-III, 
+C-II, 
+D-I","A-III, 
+B-IV, 
+C-I, 
+D-II","A-III, 
+B-IV, 
+C-II, 
+D-I",A,Simple,"Simple 
+distillation 
+separates
+chloroform (61 °C)/aniline because of their
+wide boiling gap.
+Crude oil in petroleum industry is fractionated
+by fractional distillation.
+High‑boiling 
+glycerol 
+is 
+obtained 
+from
+spent‑lye 
+via 
+distillation 
+under 
+reduced
+pressure.
+Aniline becomes steam‑volatile, so aniline–
+water is removed by steam distillation.",,No,No,,neet-2025-chemistry-q72
+Chemistry,Chapter classification pending,2025,"For the reaction A(g) 2B(g), the backward 
+reaction rate constant is higher than the forward 
+reaction rate constant by a factor of 2500, at 1000 K. 
+ 
+[Given: R= 0.0831 L atm mol–1 K–1] 
+ 
+KP for the reaction at 1000 K is",83.1,2.077×105,0.033,0.021,C,"For the elementary reversible reaction A ⇌ 2B,","For the elementary reversible reaction A ⇌ 2B,
+the equilibrium constant in concentration units is
+the ratio of rate constants:
+.
+Because Δn  = (2 – 1) = 1, 
+.
+At 1000 K, 
+.
+Thus 
+.",,No,No,,neet-2025-chemistry-q73
+Chemistry,Chapter classification pending,2025,"Given below are two statements: 
+ 
+Statement I: Benzenediazonium salt is prepared by 
+the reaction of aniline with nitrous acid at 
+ 
+273-278 K. It decomposes easily in the dry state. 
+ 
+Statement II: Insertion of iodine into the benzene 
+ring is difficult and hence iodobenzene is prepared 
+through the reaction of benzenediazonium salt with 
+KI. 
+ 
+In the light of the above statements, choose the most 
+appropriate answer from the options given below:",Both Statement I and Statement II are correct,Both Statement I and Statement II are incorrect,"Statement I is correct but Statement II is 
+incorrect","Statement I is incorrect but Statement II is 
+correct",A,Diazotization: aniline + nitrous acid at 273 – 278 K,"Diazotization: aniline + nitrous acid at 273 – 278 K
+yields highly unstable benzenediazonium
+chloride; the dry salt can explode, so Statement I
+is true. Direct iodination is reversible; instead, KI
+displaces N₂⁺ in the diazonium salt
+(Finkelstein/Sandmeyer) to give iodobenzene,
+confirming Statement II.",,No,No,,neet-2025-chemistry-q74
+Chemistry,Chapter classification pending,2025,"How many products (including stereoisomers) are 
+expected from monochlorination of the following 
+compound?",2,3,5,"6 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",D,Diagram-dependent question; explanation flagged for visual verification,The question includes a reaction/structure/diagram that is not fully represented in the extracted text. The printed answer key gives option(s) D. Refer to the original PDF page 11 for the visual question. This explanation is flagged for diagram-based manual verification.,,No,No,,neet-2025-chemistry-q75
+Chemistry,Chapter classification pending,2025,"Among the given compounds I-III, the correct order 
+of bond dissociation energy of C–H bond marked 
+with * is:",II > I > III,I > II > III,III > II > I,II > III > I,A,"Acetylenic C–H (sp, 50 % s‑character) holds","Acetylenic C–H (sp, 50 % s‑character) holds
+electron density closest to the nucleus, giving
+the strongest σ‑bond and the highest
+bond‑dissociation energy. Aryl C–H (sp², 33 % s)
+is weaker. Cyclopropane carbon is effectively sp³
+(25 % s); ring strain adds little, so its C–H bond is
+the weakest.",,No,No,,neet-2025-chemistry-q76
+Chemistry,Chapter classification pending,2025,"Which one of the following compounds does not 
+decolourize bromine water?",,,,,A,Bromine water is decolourised by compounds,"Bromine water is decolourised by compounds
+that undergo electrophilic addition to the C=C
+bond or rapid electrophilic substitution on an
+activated aromatic ring. Phenol and aniline
+activate the ring toward Br₂, while styrene’s vinyl
+double bond adds Br₂. Saturated cyclohexane
+lacks both unsaturation and ring activation, so it
+fails to decolourise bromine water.",,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 12; diagram/visual options are not fully represented in extracted text.",neet-2025-chemistry-q77
+Chemistry,Chapter classification pending,2025,The major product of the following reaction is:,,,,,B,Diagram-dependent question; explanation flagged for visual verification,The question includes a reaction/structure/diagram that is not fully represented in the extracted text. The printed answer key gives option(s) B. Refer to the original PDF page 12 for the visual question. This explanation is flagged for diagram-based manual verification.,,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 12; diagram/visual options are not fully represented in extracted text.",neet-2025-chemistry-q78
+Chemistry,Chapter classification pending,2025,"Which of the following aqueous solution will 
+exhibit highest boiling point?",0.01 M Urea,0.01 M KNO3,0.01 M Na2SO4,0.015 M C6H12O6,C,|,"| 
+ | 
+=
+/
+= 1/2500 = 4.0  ×  
+Kc
+kf kb
+10‑4
+g
+=
+(RT
+Kp
+Kc
+)Δng
+RT = 0.0831  ×  1000 = 83.1
+= 4.0  ×  
+× 83.1 ≈0.033
+Kp
+10‑4
+
+NEET
+Boiling‑point elevation (ΔTb) ∝ i m, where i is the
+van’t Hoff factor and m the molarity (≈ molality
+for these dilute solutions). Urea and glucose are
+non‑electrolytes (i = 1). KNO₃ gives two ions (i ≈ 2).
+Na₂SO₄ dissociates into 2 Na⁺ + SO₄²⁻ (i ≈ 3), so
+ΔTb—and therefore the boiling point—is highest
+for the Na₂SO₄ solution.",,No,No,,neet-2025-chemistry-q79
+Chemistry,Chapter classification pending,2025,"Match List-I with List-II. 
+List-I 
+List-II 
+A. 
+Haber process I. 
+Fe catalyst 
+B. 
+Wacker 
+oxidation 
+II. 
+PdCl2 
+C. 
+Wilkinson 
+catalyst 
+III. 
+[(PPh3)3RhCl] 
+D. 
+Ziegler 
+catalyst 
+IV. 
+TiCl4 with Al(CH3)3 
+ 
+Choose the correct answer from the options given 
+below:","A-I, B-II, C-IV, D-III","A-II, B-III, C-I, D-IV","A-I, B-II, C-III, D-IV","A-I, B-IV, C-III, D-II",C,Haber process uses finely divided Fe catalyst.,"Haber process uses finely divided Fe catalyst.
+Wacker oxidation converts alkenes to aldehydes
+with PdCl₂/CuCl₂.
+Wilkinson catalyst, [(PPh₃)₃RhCl], enables
+homogeneous hydrogenation.
+Ziegler–Natta polymerisation employs TiCl₄
+partnered with Al(CH₃)₃.
+A - I
+B - II
+C - III
+D - IV",,No,No,,neet-2025-chemistry-q80
+Chemistry,Chapter classification pending,2025,"5 moles of liquid X and 10 moles of liquid Y make 
+a solution having a vapour pressure of 70 torr. The 
+vapour pressures of pure X and Y are 63 torr and 78 
+torr respectively. Which of the following is true 
+regarding the described solution?",The solution shows positive deviation.,The solution shows negative deviation.,The solution is ideal.,"The solution has volume greater than the 
+ 
+sum of individual volumes.",B,Raoult’s law predicts,"Raoult’s law predicts
+.
+Measured pressure = 70 torr which is lower than
+ideal. A reduced vapour pressure signals stronger
+X-Y attraction than like-like interactions, giving a
+negative deviation from ideality.",,No,No,,neet-2025-chemistry-q81
+Chemistry,Chapter classification pending,2025,"Sugar ‘X’ 
+ 
+A. is found in honey. 
+ 
+B. is a keto sugar. 
+ 
+C. exists in α and β – anomeric forms. 
+ 
+D. is laevorotatory. 
+ 
+‘X’ is:",D-Glucose,D-Fructose,Maltose,Sucrose,B,Natural honey contains equal amounts of,"Natural honey contains equal amounts of
+D‑glucose and D‑fructose; the latter is a
+ketohexose, hence a keto‑sugar. In aqueous
+solution it cyclises to fructofuranose and
+fructopyranose, giving α‑ and β‑anomeric pairs.
+The specific rotation of D‑fructose is –92°, making
+it laevorotatory.",,No,No,,neet-2025-chemistry-q82
+Chemistry,Chapter classification pending,2025,"Identify the suitable reagent for the following 
+conversion.","(i) LiAlH4, (ii) H+/H2O",(i) AlH(iBu)2 (ii) H2O,"(i) NaBH4, (ii) H+/H2O","(i) H2/Pd-BaSO4 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",B,"LiAlH₄ furnishes alcohol, NaBH₄ fails with esters,","LiAlH₄ furnishes alcohol, NaBH₄ fails with esters,
+and Rosenmund reduction (H₂/Pd‑BaSO₄) works
+only on acid chlorides, not esters.",,No,No,,neet-2025-chemistry-q83
+Chemistry,Chapter classification pending,2025,"Given below are two statement: one is labelled as 
+Assertion (A) and the other is labelled as Reason 
+(R): 
+ 
+Assertion (A): 
+ undergoes SN2 reaction 
+faster than 
+. 
+ 
+Reason (R): Iodine is a better leaving group 
+because of its large size. 
+ 
+In the light of the above statements, choose the 
+correct answer from the options given below:","Both A and R are true and R is the correct 
+ 
+explanation of A.","Both A and R are true but R is not the 
+ 
+correct explanation of A.",A is true but R is false.,A is false but R is true.,A,Rate of SN2 reaction depends on leaving group,"Rate of SN2 reaction depends on leaving group
+tendency. 1‑Iodobutane reacts faster than
+1‑chlorobutane because I⁻ leaves more readily.
+Iodide’s larger, more polarizable anion disperses
+negative charge better than chloride, making it a
+significantly superior leaving group;",,No,No,,neet-2025-chemistry-q84
+Chemistry,Chapter classification pending,2025,"The standard heat of formation, in kcal/mol of Ba2+ is: 
+ 
+[Given : standard heat of formation of 
+2
+4
+SO −ion 
+(aq)= –216 kcal/mol, standard heat of crystallization 
+of BaSO4(s) = –4.5 kcal/mol, standard heat of 
+formation of BaSO4(s) = –349 kcal/mol]",–128.5,–133.0,+133.0,+220.5,A,Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)  ΔH° = ΔH°,"Ba²⁺(aq) + SO₄²⁻(aq) → BaSO₄(s)  ΔH° = ΔH°
+ = –
+4.5 kcal mol⁻¹.
+Using Hess’s law:
+ΔH° [BaSO₄(s)] = ΔH° [Ba²⁺(aq)] + ΔH°
+[SO₄²⁻(aq)] + ΔH°
+–349 = ΔH° [Ba²⁺] + (–216) + (–4.5)
+⇒ ΔH° [Ba²⁺] = –128.5 kcal mol⁻¹.",,No,No,,neet-2025-chemistry-q85
+Chemistry,Chapter classification pending,2025,"Total number of possible isomers (both structural as 
+well as stereoisomers) of cyclic ethers of molecular 
+formula C4H8O is:",6,8,10,11,C,Cyclic‑ether skeletons for C₄H₈O are:,"Cyclic‑ether skeletons for C₄H₈O are:
+(i) 
+ 
+(ii) 
+ 
+(iii) 
+(iv) 
+(v) 
+(vi) 
+Total stereochemical variants: 1 + 1 + 2 + 3 + 1 + 2 = 10
+isomers.",,No,No,,neet-2025-chemistry-q86
+Chemistry,Chapter classification pending,2025,"Identify the correct orders against the property 
+mentioned 
+ 
+A. H2O > NH3 > CHCl3 - dipole moment 
+ 
+B. XeF4 > XeO3 > XeF2 – number of lone pairs 
+ 
+on central atom 
+ 
+C. O–H > C–H > N–O – bond length 
+ 
+D. N2 > O2 > H2 – bond enthalpy 
+ 
+Choose the correct answer from the options given 
+below:","A, D only","B, D only","A, C only","B, C only",A,Dipole moments:,"• Dipole moments:
+H₂O (1.85 D) > NH₃ (1.47 D) > CHCl₃ (≈1.04 D), so A is
+true.
+• Lone‑pair counts: XeF₂ (3) > XeF₄ (2) > XeO₃ (1),
+opposite to B, so B is false.
+• Bond lengths: O–H (96 pm) < C–H (110 pm) < N–
+ 
+ | 
+ | 
+=
++
+Pideal
+χXP∘x
+χYP°Y
+=
+× 63 +
+× 78 = 73 torr
+5
+15
+10
+15
+crys.
+f 
+f 
+f
+crys.
+f 
+f 
+
+NEET
+O ≈(136 pm); C therefore incorrect.
+• Bond enthalpies:
+N≡N (946 kJ mol⁻¹) > O=O (498 kJ mol⁻¹) > H–
+H (436 kJ mol⁻¹), D is true.",,No,No,,neet-2025-chemistry-q87
+Chemistry,Chapter classification pending,2025,"Higher yield of NO in 
+ 
+2
+2
+N (g)
+O
+2NO(g)
++
+
+ can be obtained at 
+ 
+[∆H of the reaction = + 180.7 kJ mol–1] 
+ 
+A. higher temperature 
+ 
+B. lower temperature 
+ 
+C. higher concentration of N2 
+ 
+D. higher concentration of O2 
+ 
+Choose the correct answer from the options given 
+below:","A, D only","B, C only","B, C, D only","A, C, D only",D,The reaction is strongly endothermic,"The reaction is strongly endothermic
+(+180.7 kJ mol⁻¹), so raising the temperature shifts
+equilibrium toward NO. Le Chatelier’s principle
+also predicts that increasing the concentration of
+either reactant (N₂ or O₂) drives the equilibrium
+forward to re‑establish balance. Lower
+temperature would favour the exothermic
+reverse step, giving less NO.",,No,No,,neet-2025-chemistry-q88
+Chemistry,Chapter classification pending,2025,"If the rate constant of a reaction is 0.03 s–1, how 
+much time does it take for 7.2 mol L–1 concentration 
+of the reactant to get reduced to 0.9 mol L–1? 
+ 
+(Given : log 2 = 0.301)",69.3 s,23.1 s,210 s,21.0 s,A,For a first‑order reaction,"For a first‑order reaction 
+ and
+.
+Initial 
+; final 
+.
+;
+.
+.",,No,No,,neet-2025-chemistry-q89
+Chemistry,Chapter classification pending,2025,"Which one of the following reactions does NOT 
+belong to “Lassaigne’s test”?","Na
+C
+N
+NaCN
+∆
++
++
+→","2
+2Na
+S
+Na S
+∆
++
+→","Na
+X
+NaX
+∆
++
+→+","2
+2CuO
+C
+2Cu
+CO
+∆
++
+→
++
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",D,Lassaigne fusion converts hetero‑atoms of an,"Lassaigne fusion converts hetero‑atoms of an
+organic compound into water‑soluble sodium
+salts: NaCN for C + N, Na₂S for S, and NaX for
+halogens, enabling their qualitative detection.
+The CuO–carbon reduction is a metallurgical
+reaction, unrelated to the sodium‑fusion method;
+hence it is excluded from Lassaigne’s test.",,No,No,,neet-2025-chemistry-q90
+Biology,Chapter classification pending,2025,"The complex II of mitochondrial electron transport 
+chain is also known as",Cytochrome bc1,Succinate dehydrogenase,Cytochrome c oxidase,NADH dehydrogenase,B,Complex II of the mitochondrial electron,"Complex II of the mitochondrial electron
+transport 
+chain 
+is 
+known 
+as 
+Succinate
+dehydrogenase. It catalyzes the oxidation of
+succinate to fumarate in the Krebs cycle and
+transfers electrons to ubiquinone (coenzyme Q).",,No,No,,neet-2025-biology-q91
+Biology,Chapter classification pending,2025,"Polymerase chain reaction (PCR) amplifies DNA 
+following the equation.",N2,2n,2n + 1,2N2,B,"In Polymerase chain reaction, each cycle of","In Polymerase chain reaction, each cycle of
+amplification doubles the amount of DNA. So, if
+we start with one molecule of DNA, after:
+1 cycle → 2 molecules
+2 cycles → 4 molecules
+3 cycles → 8 molecules
+…and so on.
+This pattern is exponential and follows the
+formula:
+Therefore, amount of DNA after n cycles=2 
+Where n = number of cycles 
+And 2 = fold increase in DNA quantity",,No,No,,neet-2025-biology-q92
+Biology,Chapter classification pending,2025,"What are the potential drawbacks in adoption of the 
+IVF method? 
+ 
+A. High fatality risk to mother 
+ 
+B. Expensive instruments and reagents 
+ 
+C. Husband/wife necessary for being donors 
+ 
+D. Less adoption of orphans 
+ 
+E. Not available in India 
+ 
+F. Possibility that the early embryo does not 
+survive 
+ 
+Choose the correct answer from the options 
+ 
+given below:","B, D, F only.","A, C, D, F only","A, B, C, D only","A, B, C, E, F only",A,The potential drawbacks in adoption of the in-,"The potential drawbacks in adoption of the in-
+vitro fertilisation methods are;
+1. Expensive instruments and reagents as the
+assisted reproductive techniques require
+extremely high precision handling by
+specialised professionals and expensive
+instrumentation. 
+2. Less adoption of orphans as in India we have
+so many orphaned and destitute children, who
+would probably not survive till maturity,
+unless taken care of. The in-vitro fertilisation
+methods reduce the chances of legal adoption
+of orphan children.
+There is always a possibility that early embryos
+formed by in-vitro fertilisation methods do not
+survive.",,No,No,,neet-2025-biology-q93
+Biology,Chapter classification pending,2025,"What is the name of the blood vessel that carries 
+deoxygenated blood from the body to the heart in a 
+frog?",Aorta,Pulmonary artery,Pulmonary vein,Vena cava,D,The blood from the heart of frog is carried to all,"The blood from the heart of frog is carried to all
+the parts of the body through the arteries and
+the veins collect deoxygenated blood from the
+different parts of the body to the heart of frog.
+Therefore the correct answer is venacava.",,No,No,,neet-2025-biology-q94
+Biology,Chapter classification pending,2025,"Which one of the following statements refers to 
+Reductionist Biology?","Physico-chemical approach to study and 
+understand living organisms.","Physiological 
+approach 
+to 
+study 
+and 
+understand, living organisms.","Chemical approach to study and understand 
+living organisms.","Behavioural approach to study and understand 
+living organisms.",A,Reductionist Biology seeks to understand living,"Reductionist Biology seeks to understand living
+systems by studying their molecular, physical,
+and chemical properties. It explains biological
+functions in terms of the interactions of
+molecules and biophysical processes.",,No,No,,neet-2025-biology-q95
+Biology,Chapter classification pending,2025,"Given below are two statements: 
+ 
+Statement I: In the RNA world, RNA is considered 
+the first genetic material evolved to carry out 
+essential life processes. RNA acts as a genetic 
+material and also as a catalyst for some important 
+biochemical reactions in living systems. Being 
+reactive, RNA is unstable. 
+ 
+Statement II: DNA evolved from RNA and is a 
+more stable genetic material. Its double helical 
+strands being complementary, resist changes by 
+evolving repairing mechanism. 
+ 
+In the light of the above statements, choose the 
+most appropriate answer from the options given 
+below:",Both statement I and statement II are correct,Both statement I and statement II are incorrect,"Statement I is correct but statement II is 
+incorrect","Statement I is incorrect but statement II is 
+correct",A,RNA was the first genetic material.RNA used to,"RNA was the first genetic material.RNA used to
+act as a genetic material as well as a catalyst
+(there are some important biochemical reactions
+in living systems that are catalysed by RNA
+catalysts and not by protein enzymes). But, RNA
+being a catalyst was reactive and hence unstable.
+DNA has evolved from RNA with chemical
+ 
+ | 
+ | 
+k = 0.03 s‑1
+t =
+log  
+2.303
+k
+[R]0
+[R]
+[R
+= 7.2 
+]0
+mol L
+‑1
+[R] = 0.9 mol L
+‑1
+= 8
+[R]0
+[R]
+log 8 = 3 log 2 = 3(0.301) = 0.903
+t =
+× 0.903 ≈69.3 s
+2.303
+0.03
+n
+n
+
+NEET
+modifications that make it more stable. DNA
+being 
+double 
+stranded 
+and 
+having
+complementary strand further resists changes by
+evolving a process of repair.",,No,No,,neet-2025-biology-q96
+Biology,Chapter classification pending,2025,"Epiphytes that are growing on a mango branch is an 
+example of which of the following?",Commensalism (2) Mutualism,,Predation,Amensalism,A,"In commensalism, one species benefits while the","In commensalism, one species benefits while the
+other is neither harmed nor benefited. Epiphytes
+growing on mango branches gain physical
+support and access to sunlight, while the mango
+tree is unaffected. This is a classic example of
+commensalism.",,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 14; diagram/visual options are not fully represented in extracted text.",neet-2025-biology-q97
+Biology,Chapter classification pending,2025,"From the statements given below choose the correct 
+option: 
+ 
+A. The eukaryotic ribosomes are 80S and 
+prokaryotic ribosomes are 70S. 
+ 
+B. Each ribosome has two sub-units. 
+ 
+C. The two sub-units of 80S ribosome are 60S and 
+40S while that of 70S are 50S and 30S. 
+ 
+D. The two sub-units of 80S ribosome are 60S and 
+20S and that of 70S are 50S and 20S. 
+ 
+E. The two sub-units of 80S are 60S and 30S and 
+that of 70S are 50S and 30S","A, B, C are true","A, B, D are true","A, B, E are true","B, D, E are true",A,"A. ✔️ True — Eukaryotic ribosomes are 80S,","A. ✔️ True — Eukaryotic ribosomes are 80S,
+and prokaryotic ribosomes are 70S.
+B. ✔️ True — Each ribosome consists of two
+subunits.
+C. ✔️ True — 80S ribosome = 60S + 40S, and
+70S ribosome = 50S + 30S.
+D. ❌ Incorrect — 20S is not a known subunit
+of ribosomes.
+E. ❌ Incorrect — 80S subunits are 60S and
+40S, not 60S and 30S.",,No,No,,neet-2025-biology-q98
+Biology,Chapter classification pending,2025,"Which one of the following is an example of ex-situ 
+conservation?",National Park,Wildlife Sanctuary,Zoos and botanical gardens,"Protected areas. 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",C,Ex-situ conservation involves protecting an,"Ex-situ conservation involves protecting an
+endangered species by removing part of the
+population from a threatened habitat and placing
+it in a new location. Zoos and botanical gardens
+are prime examples, where organisms are
+conserved outside their natural habitat.",,No,No,,neet-2025-biology-q99
+Biology,Chapter classification pending,2025,"Given below are two statements: 
+ 
+Statement I: The primary source of energy in an 
+ecosystem is solar energy. 
+ 
+Statement II: The rate of production of organic 
+matter during photosynthesis in an ecosystem is 
+called net primary productivity (NPP). 
+ 
+In the light of the above statements, choose the 
+most appropriate answer from the options given 
+below:",Both statement I and statement II are correct,Both statement I and statement II are incorrect,"Statement I is correct but statement II is 
+incorrect","Statement I is incorrect but statement II is 
+correct",C,Statement I is correct- Solar energy is the,"Statement I is correct- Solar energy is the
+primary source of energy in an ecosystem.
+Statement II is incorrect- The rate of production
+of organic matter during photosynthesis is gross
+primary productivity.",,No,No,,neet-2025-biology-q100
+Biology,Chapter classification pending,2025,"Match List-I with List-II. 
+List-I 
+List-II 
+A. 
+Emphysema I. 
+Rapid spasms in 
+muscle due to low 
+Ca++ in body fluid 
+B. 
+Angina 
+Pectoris 
+II. 
+Damaged alveolar 
+walls and decreased 
+respiratory surface 
+C. 
+Glomerulo-
+nephritis 
+III. 
+Acute chest pain 
+when not enough 
+oxygen is reaching 
+to heart muscle 
+D. 
+Tetany 
+IV. 
+Inflammation 
+of 
+glomeruli of kidney 
+ 
+Choose the correct answer from the options given 
+below:","A-III, B-I, 
+C-IV, D-II","A-III, B-I, 
+C-II, 
+D-IV","A-II, 
+B-IV, C-III, D-I","A-II, 
+B-III, C-IV, D-I",D,Emphysema – Damaged alveolar walls and,"Emphysema – Damaged alveolar walls and
+decreased respiratory surface
+Angina pectoris – Acute chest pain when not
+enough oxygen is reaching to heart muscle
+Glomerulonephritis – Inflammation of glomeruli
+of kidney
+Tetany – Rapid spasms in muscle due to low Ca
+in body fluid",,No,No,,neet-2025-biology-q101
+Biology,Chapter classification pending,2025,"Given below are two statement: One is labelled 
+as Assertion (A) and the other is labelled as 
+Reason (R). 
+ 
+Assertion (A): Both wind and water pollinated 
+flowers are not very colourful and do not produce 
+nectar. 
+ 
+Reason (R): The flowers produce enormous 
+amount of pollen grains in wind and water 
+pollinated flowers. 
+ 
+In the light of the above statements, choose the 
+correct answer from the options given below:","Both A and R are true and R is the correct 
+explanation of A.","Both A and R are true but R is NOT the correct 
+explanation of A.",A is true but R is false.,A is false but R is true.,B,Assertion is true- Both wind and water pollinated,"Assertion is true- Both wind and water pollinated
+flowers are not very colourful and do not
+produce nectar.
+Reason is also correct- In wind and water
+pollination, pollen reaching the stigma is a
+chance factor. To compensate for this, flowers
+produce a large number of pollen grains
+compared to the number of ovules.
+But reason is not a correct explanation of
+assertion.",,No,No,,neet-2025-biology-q102
+Biology,Chapter classification pending,2025,"Which of the following is an example of non—
+distilled alcoholic beverage produced by yeast?",Whisky,Brandy,Beer,Rum,C,Wine and beer are produced without distillation,"Wine and beer are produced without distillation
+whereas whisky, brandy and rum are produced
+by distillation of the fermented broth.",,No,No,,neet-2025-biology-q103
+Biology,Chapter classification pending,2025,"Given below are two statements: 
+ 
+Statement I: In a floral formula  stands for 
+zygomorphic nature of the flower, and G stands for 
+inferior ovary. 
+ 
+Statement II: In a floral formula  stands for 
+actinomorphic nature of the flower and G stands for 
+superior ovary. 
+ 
+In the light of the above statements, choose the 
+most appropriate answer from the options given 
+below:",Both statement I and statement II are correct,Both statement I and statement II are incorrect,"Statement I is correct but statement II is 
+incorrect","Statement I is incorrect but statement II is 
+correct",D,Statement I is incorrect while statement II is,"Statement I is incorrect while statement II is
+correct.
+⊕ for actinomorphic and % for zygomorphic
+nature of flower. G for superior ovary and 
+ for
+inferior ovary.",,No,No,,neet-2025-biology-q104
+Biology,Chapter classification pending,2025,"Streptokinase produced by bacterium Streptococcus 
+is used for",Curd production,Ethanol production,Liver disease treatment,"Removing clots from blood vessels 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",D,Streptokinase produced by the bacterium,"Streptokinase produced by the bacterium
+Streptococcus is used as a ‘clot buster’ for
+removing clots from the blood vessels of patients
+who have undergone myocardial infarction
+leading to heart attack.",,No,No,,neet-2025-biology-q105
+Biology,Chapter classification pending,2025,"Which chromosome in the human genome has the 
+highest number of genes?",Chromosome X,Chromosome Y,Chromosome 1,Chromosome 10,C,"Chromosome 1 has most genes (2968), and the Y","Chromosome 1 has most genes (2968), and the Y
+has the fewest (231).",,No,No,,neet-2025-biology-q106
+Biology,Chapter classification pending,2025,"Which of the following statement is correct about 
+location of the male frog copulatory pad?",First and Second digit of fore limb,First digit of hind limb,Second digit of fore limb,First digit of the fore limb,D,Male frogs can be distinguished from the female,"Male frogs can be distinguished from the female
+frog by the presence of copulatory pad on the
+first digit of the fore limbs. This structure helps
+the male hold onto the female during
+reproduction.",,No,No,,neet-2025-biology-q107
+Biology,Chapter classification pending,2025,"Which one of the following phytohormones 
+promotes nutrient mobilization which helps in the 
+delay of leaf senescence in plants?",Ethylene,Abscisic acid,Gibberellin,Cytokinin,D,Cytokinins promote nutrient mobilisation which,"Cytokinins promote nutrient mobilisation which
+helps in the delay of leaf senescence.",,No,No,,neet-2025-biology-q108
+Biology,Chapter classification pending,2025,"While trying to find out the characteristic of a newly 
+found animal, a researcher did the histology of adult 
+animal and observed a cavity with presence of 
+mesodermal tissue towards the body wall but no 
+mesodermal tissue was observed towards the 
+alimentary canal. What could be the possible 
+coelome of that animal?",Acoelomate,Pseudocoelomate,Schizocoelomate,Spongocoelomate,B,"In certain animals, the body cavity is not fully","In certain animals, the body cavity is not fully
+lined by mesoderm. Instead, the mesoderm exists
+as scattered pouches between the ectoderm and
+endoderm and generally the mesoderm lines
+ 
+ | 
+ | 
+++
+G
+¯¯¯
+
+NEET
+only the body wall (it's present next to the
+ectoderm), and does not surround the alimentary
+canal. 
+Eg- Aschelminthes.",,No,No,,neet-2025-biology-q109
+Biology,Chapter classification pending,2025,"Match List-I with List-II. 
+List-I 
+List-II 
+A. 
+Head 
+I. 
+Enzymes 
+B. 
+Middle piece 
+II. 
+Sperm 
+motility 
+C. 
+Acrosome 
+III. 
+Energy 
+D. 
+Tail 
+IV. Genetic 
+material 
+ 
+Choose the correct answer from the options given 
+below:","A-IV, B-III, C-I, 
+D-II","A-IV, B-III, C-II, 
+D-I","A-III, B-IV, C-II, 
+D-I","A-III, B-II, 
+C-I, 
+D-IV",A,Head,"Head
+Genetic material
+Middle piece
+Energy
+Acrosome
+Enzyme
+Tail
+Sperm motility",,No,No,,neet-2025-biology-q110
+Biology,Chapter classification pending,2025,"Given below are the stages in the life cycle of 
+pteridophytes. Arrange the following stages in the 
+correct sequence. 
+ 
+A. Prothallus stage 
+ 
+B. Meiosis in spore mother cells 
+ 
+C. Fertilisation 
+ 
+D. Formation of archegonia and antheridia in 
+gametophyte. 
+ 
+E. Transfer of antherozoids to the archegonia in 
+presence of water. 
+ 
+Choose the correct answer from the options given 
+ 
+below:","B, A, D, E, C","B, A, E, C, D","D, E, C, A, B","E, D, C, B, A",A,"In pteridophytes, the main plant body is a","In pteridophytes, the main plant body is a
+sporophyte which is differentiated into true root,
+stem and leaves. The sporophytes bear sporangia
+that are subtended by leaf-like appendages
+called sporophylls. The sporangia produce spores
+by meiosis in spore mother cells. The spores
+germinate to give rise to inconspicuous, small but
+multicellular, free-living, mostly photosynthetic
+thalloid gametophytes called prothallus. The
+gametophytes bear male and female sex organs
+called antheridia and archegonia, respectively.
+Water is required for transfer of antherozoids –
+the male gametes released from the antheridia,
+to the mouth of archegonium. Fusion of male
+gamete with the egg present in the archegonium
+result in the formation of zygote. Zygote
+thereafter 
+produces 
+a 
+multicellular 
+well-
+differentiated sporophyte which is the dominant
+phase of the pteridophytes.",,No,No,,neet-2025-biology-q111
+Biology,Chapter classification pending,2025,"Cardiac activities of the heart are regulated by: 
+ 
+A. Nodal tissue 
+ 
+B. A special neural centre in the medulla 
+oblongata 
+ 
+C. Adrenal medullary hormones 
+ 
+D. Adrenal cortical hormones 
+ 
+Choose the correct answer from the options given 
+below:","A, B and C Only.","A, B, C and D","A, C and D Only","A, B and D Only",A,Cardiac activities of heart are regulated by,"Cardiac activities of heart are regulated by
+Nodal tissue- SA node (sinoatrial node):
+pacemaker, AV node (atrioventricular node),
+Bundle of His and Purkinje fibers.
+A Special tissue in the medulla oblongata.
+Adrenal medullary hormone- Adrenaline and
+nor-adrenaline",,No,No,,neet-2025-biology-q112
+Biology,Chapter classification pending,2025,"Which of following organisms cannot fix nitrogen? 
+ 
+A. Azotobacter 
+B. Oscillatoria 
+ 
+C. Anabaena 
+D. Volvox 
+ 
+E. 
+Nostoc 
+ 
+Choose the correct answer from the options given 
+below:",A only,D only,B only,"E only 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",B,The nodules on the roots of leguminous plants,"The nodules on the roots of leguminous plants
+are formed by the symbiotic association of
+Rhizobium. 
+These 
+bacteria 
+fix 
+atmospheric
+nitrogen into organic forms, which is used by the
+plant as
+nutrient. Other bacteria can fix atmospheric
+nitrogen while free-living in the soil (examples
+Azospirillum and Azotobacter), thus enriching
+the nitrogen content of the soil. Cyanobacteria
+are autotrophic microbes widely distributed in
+aquatic and terrestrial environments many of
+which 
+can 
+fix 
+atmospheric 
+nitrogen, 
+e.g.
+Anabaena, Nostoc, Oscillatoria, etc.",,No,No,,neet-2025-biology-q113
+Biology,Chapter classification pending,2025,"Given below are two statements: 
+ 
+Statement I: Transfer RNAs and ribosomal RNA 
+do not interact with mRNA. 
+ 
+Statement II: RNA interference (RNAi) takes 
+place in all eukaryotic organisms as a method of 
+cellular defence. 
+ 
+In the light of the above statements, choose the 
+most appropriate answer from the options given 
+below:",Both statement I and statement II are correct,Both statement I and statement II are incorrect,"Statement I is correct but statement II is 
+incorrect","Statement I is incorrect but statement II is 
+correct",D,tRNA interacts with mRNA during translation by,"tRNA interacts with mRNA during translation by
+matching its anticodon to the mRNA codon.
+rRNA is part of the ribosome and helps in
+aligning mRNA and tRNA, facilitating protein
+synthesis.
+RNA interference (RNAi) takes place in all
+eukaryotic organisms as a method of cellular
+defence.",,No,No,,neet-2025-biology-q114
+Biology,Chapter classification pending,2025,"In the above represented plasmid an alien piece of 
+DNA is inserted at EcoRI site. Which of the 
+following strategies will be chosen to select the 
+recombinant colonies?","Using ampicillin & tetracyclin containing 
+medium plate.",Blue color colonies will be selected.,White color colonies will be selected.,"Blue color colonies grown on ampicillin plates 
+can be selected.",C,"In insertional inactivation process, a recombinant","In insertional inactivation process, a recombinant
+DNA is inserted into the β-galactosidase gene,
+which inactivates the enzyme.
+When no insert is present, the enzyme works,
+and colonies turn blue due to a chromogenic
+substrate.
+When the insert is present, the enzyme is
+inactivated, and white(no colour) appears,
+identifying the colonies as recombinant.",,No,No,,neet-2025-biology-q115
+Biology,Chapter classification pending,2025,"Which of the following genetically engineered 
+organisms was used by Eli Lilly to prepare human 
+insulin?",Bacterium,Yeast,Virus,Phage,A,"Eli Lilly, a pharmaceutical company, was the first","Eli Lilly, a pharmaceutical company, was the first
+to commercialise genetically engineered human
+insulin under the brand name Humulin.
+Scientists inserted the human insulin gene into
+plasmids, which were then introduced into
+genetically engineered Escherichia coli bacteria
+(a type of bacterium).",,No,No,,neet-2025-biology-q116
+Biology,Chapter classification pending,2025,"Name the class of enzyme that usually catalyze the 
+following reaction: 
+ 
+S – G + S# → S + S# – G 
+ 
+Where, G → a group other than hydrogen 
+ 
+ S → a substrate 
+ 
+ S# → another substrate",Hydrolase,Lyase,Transferase,Ligase,C,S–G + S# → S + S#–G,"S–G + S# → S + S#–G
+Where:
+G is a group other than hydrogen,
+S and S# are substrates.
+The transfer of a functional group (G) from one
+molecule (S) to another (S#).
+Such reactions are catalyzed by Transferases,
+which are enzymes that transfer functional
+groups from one molecule to another.",,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 17; diagram/visual options are not fully represented in extracted text.",neet-2025-biology-q117
+Biology,Chapter classification pending,2025,"Find the statement that is NOT correct with regard 
+to the structure of monocot stem.",Hypodermis is parenchymatous.,Vascular bundles are scattered.,Vascular bundles are conjoint and closed.,Phloem parenchyma is absent.,A,"In a monocot stem,","In a monocot stem,
+ 
+ | 
+ | 
+
+NEET
+The hypodermis is sclerenchymatous, not
+parenchymatous.
+ Vascular bundles are scattered.
+ Vascular bundles are conjoint and closed.
+ Phloem parenchyma is absent.",,No,No,,neet-2025-biology-q118
+Biology,Chapter classification pending,2025,"The correct sequence of events in the life cycle of 
+bryophytes is 
+ 
+A. Fusion of antherozoid with egg. 
+ 
+B. Attachment of gametophyte to substratum. 
+ 
+C. Reduction division to produce haploid spores. 
+ 
+D. Formation of sporophyte. 
+ 
+E. 
+Release of antherozoids into water. 
+ 
+Choose the correct answer from the option given 
+below:","D, E, A, C, B","B, E, A, C, D","B, E, A, D, C","D, E, A, B, C",C,The correct sequence of events in the life cycle,"The correct sequence of events in the life cycle
+of bryophytes is:
+B: Attachment of gametophyte to substratum
+E: Release of antherozoids into water
+A: Fusion of antherozoid with egg
+D: Formation of sporophyte
+C: Reduction division to produce haploid
+spores
+This 
+sequence 
+reflects 
+the 
+alternation 
+of
+generations in bryophytes, where the dominant
+gametophyte generation gives rise to the
+sporophyte after fertilization.",,No,No,,neet-2025-biology-q119
+Biology,Chapter classification pending,2025,"Which are correct: 
+ 
+A. Computed 
+tomography 
+and 
+magnetic 
+ 
+resonance imaging detect cancers of internal 
+ 
+organs. 
+ 
+B. Chemotherapeutics drugs are used to kill non-
+ 
+cancerous cells. 
+ 
+C. -interferon activate the cancer patients’ 
+ 
+immune system and helps in destroying the 
+ 
+tumour. 
+ 
+D. Chemotherapeutic 
+drugs 
+are 
+biological 
+ 
+response modifiers. 
+ 
+E. 
+In the case of leukaemia blood cells counts are 
+ 
+decreased. 
+ 
+Choose the correct answer from the option given 
+below:",B and D only,D and E only,C and D only,A and C only,D,Computed tomography and magnetic resonance,"Computed tomography and magnetic resonance
+imaging detect cancers of internal organs.
+Several chemotherapeutic drugs are used to kill
+cancerous 
+cells. 
+The 
+patients 
+are 
+given
+substances called biological response modifiers
+such as α-interferon which activates their immune
+system and helps in destroying the tumor.
+Increased cell counts are found in the case of
+leukemias.",,No,No,,neet-2025-biology-q120
+Biology,Chapter classification pending,2025,"Match List-I with List-II. 
+List-I 
+List-II 
+A. 
+Centromere 
+I. 
+Mitochondrion 
+B. 
+Cilium 
+II. 
+Cell division 
+C. 
+Cristae 
+III. 
+Cell movement 
+D. 
+Cell membrane 
+IV. 
+Phospholipid 
+Bilayer 
+ 
+Choose the correct answer from the options given 
+below:","A-I, 
+B-II, 
+C-III, 
+D-IV","A-II, 
+B-I, 
+C-IV, 
+D-III","A-IV, 
+B-II, 
+C-III, 
+D-I","A-II, 
+B-III, 
+C-I, 
+D-IV 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",D,A.,"A.
+Centromere
+II.
+Cell division (site
+where spindle
+fibres attach during
+mitosis)
+B.
+Cilium
+III.
+Cell movement
+(helps in
+locomotion or
+movement of
+substances)
+C.
+Cristae
+I.
+Mitochondrion
+(infoldings of the
+inner mitochondrial
+membrane)
+D.
+Cell
+membrane
+IV.
+Phospholipid
+bilayer (basic
+structure of the
+plasma membrane)",,No,No,,neet-2025-biology-q121
+Biology,Chapter classification pending,2025,"Match List-I with List-II. 
+List-I 
+List-II 
+A. 
+Chlorophyll a 
+I. 
+Yellow-green 
+B. 
+Chlorophyll b 
+II. 
+Yellow 
+C. 
+Xanthophylls 
+III. 
+Blue-green 
+D. 
+Carotenoids 
+IV. 
+Yellow 
+to 
+Yellow-orange 
+ 
+Choose the option with all correct matches.","A-III, 
+B-IV, 
+C-II, 
+D-I","A-III, 
+B-I, 
+C-II, 
+D-IV","A-I, 
+B-II, 
+C-IV, 
+D-III","A-I, 
+B-IV, 
+C-III, 
+D-II",B,A chromatographic separation of the leaf,"A chromatographic separation of the leaf
+pigments shows that the colour that we see in
+leaves is not due to a single pigment but
+due to four pigments:
+Chlorophyll a (bright or blue green in the
+chromatogram), chlorophyll b (yellow
+green), xanthophylls (yellow) and carotenoids
+(yellow to yellow-orange).
+These pigments are involved in capturing light
+energy during photosynthesis, and each has a
+characteristic colour based on its light
+absorption spectrum.",,No,No,,neet-2025-biology-q122
+Biology,Chapter classification pending,2025,"Find the correct statements: 
+ 
+A. In human pregnancy, the major organ systems 
+ 
+are formed at the end of 12 weeks. 
+ 
+B. In human pregnancy the major organ systems 
+ 
+are formed at the end of 8 weeks. 
+ 
+C. In human pregnancy heart is formed after one 
+ 
+month of gestation. 
+ 
+D. In human pregnancy, limbs and digits develop 
+ 
+by the end of second month. 
+ 
+E. 
+In human pregnancy the appearance of hair 
+ 
+usually observed in the fifth month. 
+ 
+Choose the correct answer from the options given 
+below:",A and E Only,B and C Only,"B, C, D and E Only","A, C, D and E Only",D,"By the end of 12 weeks (first trimester), most of","By the end of 12 weeks (first trimester), most of
+the major organ systems are formed.",,No,No,,neet-2025-biology-q123
+Biology,Chapter classification pending,2025,"In the seeds of cereals, the outer covering of 
+endosperm separates the embryo by a protein-rich 
+layer called:",Coleoptile,Coleorhiza,Integument,Aleurone layer,D,In the seeds of cereals such as maize the seed,"In the seeds of cereals such as maize the seed
+coat is membranous and generally fused with the
+fruit wall. The endosperm is bulky and stores
+food. The outer covering of endosperm separates
+the embryo by a proteinous layer called aleurone
+layer.",,No,No,,neet-2025-biology-q124
+Biology,Chapter classification pending,2025,"Which of the following diagrams is correct with 
+regard to the proximal (P) and distal (D) tubule of 
+the Nephron.",,,,,B,Diagram-dependent question; explanation flagged for visual verification,The question includes a reaction/structure/diagram that is not fully represented in the extracted text. The printed answer key gives option(s) B. Refer to the original PDF page 18 for the visual question. This explanation is flagged for diagram-based manual verification.,,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 18; diagram/visual options are not fully represented in extracted text.",neet-2025-biology-q125
+Biology,Chapter classification pending,2025,"Identify the part of a bio-reactor which is used as a 
+foam braker from the given figure.",A,B,D,C,D,|,"| 
+ | 
+
+NEET",,Yes,No,"Refer to the original NEET 2025 Code 45 PDF, page 18; diagram/visual options are not fully represented in extracted text.",neet-2025-biology-q126
+Biology,Chapter classification pending,2025,"Given below are two statements: One is labelled as 
+Assertion (A) and the other is labelled as Reason 
+(R). 
+ 
+Assertion (A): A typical unfertilized, angiosperm 
+embryo sac at maturity is 8 nucleate and 7-celled. 
+ 
+ Reason (R): The egg apparatus has 2 polar nuclei. 
+ 
+In the light of the above statements, choose the 
+correct answer from the options given below:","Both A and R are true and R is the correct 
+ 
+explanation of A.","Both A and R are true but R is NOT the correct 
+ 
+explanation of A.",A is true but R is false.,"A is false but R is true. 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",C,Assertion (A) is true: A mature angiosperm,"Assertion (A) is true: A mature angiosperm
+embryo sac is 8-nucleate and 7-celled (3
+antipodals, 2 synergids, 1 egg cell, and 1
+central cell with 2 polar nuclei).
+Reason (R) is false: The egg apparatus
+contains 1 egg cell and 2 synergids, not 2
+polar nuclei. The 2 polar nuclei are present in
+the central cell, not the egg apparatus.",,No,No,,neet-2025-biology-q127
+Biology,Chapter classification pending,2025,"A 
+specialized 
+membranous 
+structure 
+in 
+a 
+prokaryotic cell which helps in cell wall formation, 
+DNA replication and respiration is:",Mesosome,Chromatophores,Cristae,Endoplasmic Reticulum,A,Mesosomes are specialized infoldings of the,"Mesosomes are specialized infoldings of the
+plasma membrane in prokaryotic cells. They
+assist in:
+Cell wall formation
+DNA replication
+Respiration",,No,No,,neet-2025-biology-q128
+Biology,Chapter classification pending,2025,"Which of the following are the post-transcriptional 
+events in an eukaryotic cell? 
+ 
+A. Transport of pre-mRNA to cytoplasm prior to 
+ 
+splicing. 
+ 
+ 
+B. Removal of introns and joining of exons. 
+ 
+C. Addition of methyl group at 5’ end of hnRNA. 
+ 
+D. Addition of adenine residues at 3’ end of 
+ 
+hnRNA. 
+ 
+E. 
+Base pairing of two complementary RNAs. 
+ 
+Choose the correct answer from the options given 
+below:","A, B, C only","B, C, D only","B, C, E only","C, D, E only",B,The post-transcriptional events in a eukaryotic,"The post-transcriptional events in a eukaryotic
+cell include:
+B. Removal of introns and joining of exons
+(splicing)
+C. Addition of a methyl guanosine cap at the
+5′ end of hnRNA (capping)
+D. Addition of adenine residues at the 3′ end
+(poly-A tailing)
+A is incorrect because transport to cytoplasm
+occurs after splicing, and E (base pairing of two
+complementary RNAs) is not a typical post-
+transcriptional modification.",,No,No,,neet-2025-biology-q129
+Biology,Chapter classification pending,2025,"What is the pattern of inheritance for polygenic 
+trait?",Mendelian inheritance pattern,Non-mendelian inheritance pattern,Autosomal dominant pattern,X-linked recessive inheritance pattern,B,"Polygenic traits are controlled by multiple genes,","Polygenic traits are controlled by multiple genes,
+each contributing a small additive effect. These
+traits do not follow Mendel’s laws of inheritance
+and exhibit continuous variation (e.g., skin color,
+height), hence they follow a non-Mendelian
+inheritance pattern.",,No,No,,neet-2025-biology-q130
+Biology,Chapter classification pending,2025,"Which one of the following enzymes contains 
+‘Haem’ as the prosthetic group?",RuBisCo,Carbonic anhydrase,Succinate dehydrogenase,Catalase,D,"In peroxidase and catalase enzyme, which","In peroxidase and catalase enzyme, which
+catalyze the breakdown of hydrogen peroxide to
+water and oxygen, haem is the prosthetic group.",,No,No,,neet-2025-biology-q131
+Biology,Chapter classification pending,2025,"Each of the following characteristics represent a 
+Kingdom proposed by Whittaker. Arrange the 
+following in increasing order of complexity of body 
+organization. 
+ 
+A. Multicellular heterotrophs with cell wall made 
+ 
+of chitin. 
+ 
+B. Heterotrophs with tissue/organ/organ system 
+ 
+level of body organization. 
+ 
+C. Prokaryotes 
+with 
+cell 
+wall 
+made 
+of 
+ 
+polysaccharides and amino acids. 
+ 
+D. Eukaryotic autotrophs with tissue/organ level 
+ 
+of body organization. 
+ 
+E. 
+Eukaryotes with cellular body organization. 
+ 
+Choose the correct answer from the options given 
+below:","A, C, E, B, D","C, E, A, D, B","A, C, E, D, B","C, E, A, B, D",B,Explanation (Increasing order of body complexity,"Explanation (Increasing order of body complexity
+based on Whittaker’s 5 Kingdom classification):
+C. Prokaryotes with cell wall (Kingdom
+Monera) – simplest
+E. Eukaryotes with cellular body organization
+(Kingdom Protista)
+A. Multicellular heterotrophs with chitinous
+cell wall (Kingdom Fungi)
+D. Eukaryotic autotrophs with tissue/organ
+level (Kingdom Plantae)
+B. Heterotrophs with tissue/organ/organ
+system (Kingdom Animalia) – most complex
+This sequence reflects increasing levels of
+structural and functional complexity.",,No,No,,neet-2025-biology-q132
+Biology,Chapter classification pending,2025,Who is known as the father of Ecology in India?,S. R. Kashyap,Ramdeo Misra,Ram Udar,Birbal Sahni,B,Ramdeo Misra is regarded as the Father of,"Ramdeo Misra is regarded as the Father of
+Ecology in India for his pioneering work in the
+field of ecology and environmental science,
+especially ecosystem analysis and conservation
+biology.",,No,No,,neet-2025-biology-q133
+Biology,Chapter classification pending,2025,"Match List-I with List-II. 
+List-I 
+List-II 
+A. 
+Alfred Hershey 
+and 
+Martha 
+Chase 
+I. 
+Streptococcus 
+Pneumoniae 
+B. 
+Euchromatin 
+II. 
+Densely 
+packed 
+and dark-stained 
+C. 
+Frederick 
+Griffith 
+III. 
+Loosely 
+packed 
+and light-stained 
+D. 
+Heterochromatin IV. 
+DNA as genetic 
+material 
+confirmation 
+ 
+Choose the correct answer from the options given 
+below:","A-II, 
+B-IV, 
+C-I, 
+D-III","A-IV, 
+B-II, 
+C-I, 
+D-III","A-IV, 
+B-III, 
+C-I, 
+D-II","A-III, 
+B-II, 
+C-IV, 
+D-I",C,A.,"A.
+Alfred
+Hershey
+and Martha
+Chase
+IV.
+DNA as genetic
+material
+confirmation
+B.
+Euchromati
+n
+III.
+Loosely packed
+and light-stained
+C.
+Frederick
+Griffith
+I.
+Streptococcus
+pneumoniae
+D.
+Heterochro
+matin
+II.
+Densely packed
+and dark-stained",,No,No,,neet-2025-biology-q134
+Biology,Chapter classification pending,2025,"Neoplastic characteristics of cells refers to: 
+ 
+A. A mass of proliferating cell 
+ 
+B. Rapid growth of cells 
+ 
+C. Invasion and damage to the surrounding tissue 
+ 
+D. Those confined to original location 
+ 
+Choose the correct answer from the options given 
+below:","A, B only","A, B, C only","A, B, D only","B, C, D only 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",B,The malignant tumors are a mass of proliferating,"The malignant tumors are a mass of proliferating
+cells called neoplastic or tumor cells. These cells
+grow very rapidly, invading and damaging the
+surrounding normal tissues.
+ 
+ | 
+ | 
+
+NEET
+On the other hand, Benign tumors normally
+remain confined to their original location and do
+not spread to other parts of the body and cause
+little damage.",,No,No,,neet-2025-biology-q135
+Biology,Chapter classification pending,2025,"Given below are two statements: 
+ 
+Statement I: The DNA fragments extracted from 
+gel electrophoresis can be used in construction of 
+recombinant DNA. 
+ 
+Statement II: Smaller size DNA fragments are 
+observed near anode while larger fragments are 
+found near the wells in an agarose gel. 
+ 
+In the light of the above statements, choose the most 
+appropriate answer from the options given below:",Both statement I and statement II are correct,Both statement I and statement II are incorrect,"Statement I is correct but statement II is 
+incorrect","Statement I is incorrect but statement II is 
+correct",A,The DNA fragments extracted from the gel,"The DNA fragments extracted from the gel
+electrophoresis can be used in the
+construction of recombinant DNA molecules
+by joining them with cloning vectors.
+Since DNA fragments are negatively charged
+molecules, therefore they can be separated
+by forcing them to move towards the anode
+under an electric field through a
+medium/matrix.
+The DNA fragments separate according to
+their size through sieving effect provided by
+the agarose gel. Hence, the smaller the
+fragment size, the farther it moves. 
+Therefore, smaller fragments will be observed
+at the anode whereas the larger DNA
+fragments near the wells in agarose gel.",,No,No,,neet-2025-biology-q136
+Biology,Chapter classification pending,2025,"Match List I with List II. 
+ 
+ 
+List I 
+ 
+List II 
+ 
+A. Adenosine 
+I. 
+Nitrogen base 
+ 
+B. Adenylic acid 
+II. Nucleotide 
+ 
+C. Adenine 
+III. Nucleoside 
+ 
+D. Alanine 
+IV. Amino acid 
+ 
+Choose the option with all correct matches.","A-III, B-IV, C-II, D-I","A-III, B-II, C-IV, D-I","A-III, B-II, C-I, D-IV","A-II, B-III, C-I, D-IV",C,List -I,"List -I
+List -II
+Adenosine
+Nucleoside
+Adenylic acid
+Nucleotide
+Adenine
+Nitrogenous base
+Alanine
+Amino acid",,No,No,,neet-2025-biology-q137
+Biology,Chapter classification pending,2025,"Consider the following: 
+ 
+A. The reductive division for the human female 
+gametogenesis starts earlier than that of the 
+male gametogenesis. 
+ 
+B. The gap between the first meiotic division and 
+the second meiotic division is much shorter for 
+males compared to females. 
+ 
+C. The first polar body is associated with the 
+formation of the primary oocyte. 
+ 
+D. Luteinizing Hormone (LH) surge leads to 
+disintegration of the endometrium and onset of 
+menstrual bleeding. 
+ 
+Choose the correct answer from the options given 
+below:",A and B are true,A and C are true,B and D are true,B and C are true,A,The reduction division for the human female,"The reduction division for the human female
+gametogenesis starts earlier than that of male
+gametogenesis as in females the reduction
+division is started before the birth of female
+baby.i.e., during the embryonic stages whereas
+in males, spermatogenesis begins at puberty.
+The gap between the first meiotic division and
+second meiotic division is much shorter for
+males as compared to females because in
+females, oogonia cells start division during
+embryonic stages and enter into prophase-I of
+the meiotic division and get temporarily
+arrested at that stage, called primary oocytes. 
+Once puberty is attained in females, the
+primary oocytes complete prophase-I of first
+meiotic division to form secondary oocytes.
+The first meiotic division in females is an
+unequal division resulting in the formation of a
+large haploid secondary oocyte and a tiny
+first polar body.
+ Degeneration of corpus luteum in the
+absence of fertilisation, causes disintegration
+of the endometrium lining of the uterus
+leading to menstruation.",,No,No,,neet-2025-biology-q138
+Biology,Chapter classification pending,2025,All living members of the class Cyclostomata are:,Free living,Endoparasite,Symbiotic,Ectoparasite,D,All living members of the class Cyclostomata are,"All living members of the class Cyclostomata are
+ectoparasites on some fishes.",,No,No,,neet-2025-biology-q139
+Biology,Chapter classification pending,2025,"Given below are two statements : one is labelled as 
+Assertion (A) and the other is labelled as Reason 
+(R). 
+ 
+Assertion (A): The primary function of the Golgi 
+apparatus is to package the materials made by the 
+endoplasmic reticulum and deliver it to intracellular 
+targets and outside the cell. 
+ 
+Reason (R): Vesicles containing materials made by 
+the endoplasmic reticulum fuse with the cis face of 
+the Golgi apparatus, and they are modified and 
+released from the trans face of the Golgi apparatus. 
+ 
+In the light of the above statements, choose the 
+correct answer from the options given below:","Both A and R are true and R is the correct 
+explanation of A","Both A and R are true but R is not the correct 
+explanation of A",A is true but R is false,A is false but R is true,A,Assertion (A): True – The Golgi apparatus,"Assertion (A): True – The Golgi apparatus
+functions to package and sort materials from
+the 
+ER 
+and 
+delivers 
+them 
+to 
+various
+destinations.
+Reason 
+(R): 
+True 
+– 
+Vesicles 
+from 
+the
+endoplasmic reticulum fuse with the cis face
+of the Golgi, and after processing, materials
+are released from the trans face.",,No,No,,neet-2025-biology-q140
+Biology,Chapter classification pending,2025,"Match List I with List II. 
+ 
+ 
+List I 
+ 
+List II 
+ 
+A. Scutellum 
+I. 
+Persistent nucellus 
+ 
+B. Non-albuminous 
+II. 
+Cotyledon of 
+ 
+ 
+seed 
+ 
+Monocot seed 
+ 
+C. Epiblast 
+III. Groundnut 
+ 
+D. Perisperm 
+IV. Rudimentary 
+ 
+ 
+ 
+ 
+cotyledon 
+ 
+Choose the option with all correct matches.","A-II, B-III, C-IV, D-I","A-IV, B-III, C-II, D-I","A-IV, B-III, C-I, D-II","A-II, B-IV, C-III, D-I",A,A. Scutellum – II. Cotyledon of monocot seed,"A. Scutellum – II. Cotyledon of monocot seed
+B. Non-albuminous seed – III. Groundnut (no
+residual endosperm)
+C. Epiblast – IV. Rudimentary cotyledon (found
+in monocots)
+D. Perisperm – I. Persistent nucellus (e.g., in
+black pepper, beet)",,No,No,,neet-2025-biology-q141
+Biology,Chapter classification pending,2025,"Given below are two statements : one is labelled as 
+Assertion (A) and the other is labelled as Reason 
+(R). 
+ 
+Assertion (A): All vertebrates are chordates but all 
+chordates are not vertebrate. 
+ 
+Reason (R): The members of subphylum vertebrata 
+possess notochord, during the embryonic period, the 
+notochord is replaced by a cartilaginous or bony 
+vertebral column in adults. 
+ 
+In the light of the above statements, choose the 
+correct answer from the options given below:","Both A and R are true and R is the correct 
+explanation of A","Both A and R are true but R is not the correct 
+explanation of A",A is true but R is false,"A is false but R is true 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",A,The members of subphylum Vertebrata possess,"The members of subphylum Vertebrata possess
+notochord during the embryonic period. 
+The notochord is replaced by a cartilaginous or
+bony vertebral column in the adult. Thus all
+vertebrates are chordates but all chordates are
+not vertebrates.",,No,No,,neet-2025-biology-q142
+Biology,Chapter classification pending,2025,Identify the statement that is NOT correct.,"Each antibody has two light and two heavy 
+chains.","The heavy and light chains are held together by 
+disulfide bonds.","Antigen binding site is located at C-terminal 
+region of antibody molecules.","Constant region of heavy and light chains are 
+located at C-terminus of antibody molecules.",C,Each antibody molecule has four peptide,"Each antibody molecule has four peptide
+chains, two small called light chains and two
+longer called heavy chains.
+The antigen binding site is present at the N-
+terminal region of the antibody molecule.
+Constant regions of heavy and light chains are
+located at the C-terminal of the antibody
+molecule.",,No,No,,neet-2025-biology-q143
+Biology,Chapter classification pending,2025,"Silencing of specific mRNA is possible via RNAi 
+because of -",Complementary dsRNA,Inhibitory ssRNA,Complementary tRNA,Non-complementary ssRNA,A,|,"| 
+ | 
+
+NEET
+RNA interference (RNAi) takes place in all
+eukaryotic organisms as a method of cellular
+defense. 
+This method involves silencing of a specific
+mRNA due to a complementary dsRNA
+molecule that binds to and prevents
+translation of the mRNA and thereby silencing
+the specific mRNA.",,No,No,,neet-2025-biology-q144
+Biology,Chapter classification pending,2025,"Genes R and Y follow independent assortment. If 
+RRYY produce round yellow seeds and rryy 
+produce wrinkled green seeds, what will be the 
+phenotypic ratio of the F2 generation?",Phenotypic ratio - 1 : 2 : 1,Phenotypic ratio - 3 : 1,Phenotypic ratio - 9 : 3 : 3 : 1,Phenotypic ratio - 9 : 7,C,When RRYY (round yellow) is crossed with rryy,"When RRYY (round yellow) is crossed with rryy
+(wrinkled green), the F hybrids (RrYy) are all
+round yellow. Selfing of the F results in F with
+phenotypic ratio of 9 round yellow : 3 round
+green : 3 wrinkled yellow : 1 wrinkled green.",,No,No,,neet-2025-biology-q145
+Biology,Chapter classification pending,2025,Histones are enriched with -,Lysine & Arginine,Leucine & Lysine,Phenylalanine & Leucine,Phenylalanine & Arginine,A,Histones are rich in lysine and arginine.,Histones are rich in lysine and arginine.,,No,No,,neet-2025-biology-q146
+Biology,Chapter classification pending,2025,The first menstruation is called:,Menopause,Menarche,Diapause,Ovulation,B,The first menstruation in females begins at,"The first menstruation in females begins at
+puberty and is called menarche.",,No,No,,neet-2025-biology-q147
+Biology,Chapter classification pending,2025,"Match List - I with List - II. 
+ 
+ 
+List - I 
+ 
+List - II 
+ 
+A. Heart 
+I. 
+Erythropoietin 
+ 
+B. Kidney 
+II. 
+Aldosterone 
+ 
+C. Gastro-intestinal 
+III. Atrial natriuretic 
+ 
+ 
+tracts 
+ 
+factor 
+ 
+D. Adrenal Cortex 
+IV. Secretin 
+ 
+Choose the correct answer from the options given 
+below:","A-II, B-I, C-III, D-IV","A-IV, B-III, C-II, D-I","A-I, B-III, C-IV, D-II","A-III, B-I, C-IV, D-II",D,Heart – Atrial natriuretic factor,"Heart – Atrial natriuretic factor
+kidney – Erythropoietin
+Gastro-intestinal tract – Secretin
+Adrenal Cortex – Aldosterone",,No,No,,neet-2025-biology-q148
+Biology,Chapter classification pending,2025,The protein portion of an enzyme is called:,Cofactor,Coenzyme,Apoenzyme,Prosthetic group,C,The protein portion of the enzyme is called the,"The protein portion of the enzyme is called the
+apoenzyme.",,No,No,,neet-2025-biology-q149
+Biology,Chapter classification pending,2025,"Which of the following is the unit of productivity of 
+an Ecosystem?",gm–2,KCal m–2,KCal m–3,(KCal m–2)yr–1,D,Productivity is expressed in terms of gm yr or,"Productivity is expressed in terms of gm yr or
+(kcal m ) yr .",,No,No,,neet-2025-biology-q150
+Biology,Chapter classification pending,2025,"Sweet potato and potato represent a certain type of 
+evolution. Select the correct combination of terms 
+to explain the evolution.","Analogy, convergent","Homology, divergent","Homology, convergent","Analogy, divergent",A,Potato is a stem modification (tuber) while Sweet,"Potato is a stem modification (tuber) while Sweet
+potato is a root modification (root tuber). Both
+store food and perform similar functions, but
+have different origins. This means they are
+analogous organs (similar function, different
+origin), which arises due to Convergent evolution
+i.e. unrelated organisms independently evolve
+similar traits as a result of having to adapt to
+similar environments or ecological niches.",,No,No,,neet-2025-biology-q151
+Biology,Chapter classification pending,2025,"With the help of given pedigree, find out the 
+probability for the birth of a child having no disease 
+and being a carrier (has the disease mutation in one 
+allele of the gene) in F3 generation.",1/4,1/2,1/8,"Zero 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",A,This pedigree shows an X-linked recessive,"This pedigree shows an X-linked recessive
+disorder:
+Females with one mutant allele (X X) are
+carriers.
+Males with the mutant X are affected (as they
+have only one X chromosome).
+The probability of a child being a carrier (i.e. X X)
+and unaffected in the F generation;
+The F couple (carrier female X X and unaffected
+male XY):
+Possible gametes from unaffected male XY are
+having: X and Y
+Possible gametes from carrier female X X are
+having: X and Y
+ 
+X
+X
+X
+X X
+X X
+Y
+X Y
+XY
+Possible offspring in F generation;
+X X → unaffected female
+X X → carrier female
+XY → unaffected male
+X Y → affected male
+Out of 4, only 1 child (X X) is a carrier and
+unaffected.
+So, the probability = 1/4",,No,No,,neet-2025-biology-q152
+Biology,Chapter classification pending,2025,"Given below are two statements : one is labelled as 
+Assertion (A) and the other is labelled as Reason 
+(R). 
+ 
+Assertion (A): Cells of the tapetum possess dense 
+cytoplasm and generally have more than one 
+nucleus. 
+ 
+Reason (R): Presence of more than one nucleus in 
+the tapetum increases the efficiency of nourishing 
+the developing microspore mother cells. 
+ 
+In the light of the above statements, choose the most 
+appropriate answer from the options given below:","Both A and R are true and R is the correct 
+explanation of A","Both A and R are true but R is not the correct 
+explanation of A",A is true but R is false,A is false but R is true,C,Assertion is true- Cells of the tapetum possess,"Assertion is true- Cells of the tapetum possess
+dense cytoplasm and generally have more than
+one nucleus.
+But reason is false- The innermost wall layer is
+the tapetum which nourishes the developing
+pollen grains.",,No,No,,neet-2025-biology-q153
+Biology,Chapter classification pending,2025,"How many meiotic and mitotic divisions need to 
+occur for the development of a mature female 
+gametophyte from the megaspore mother cell in an 
+angiosperm plant?",2 Meiosis and 3 Mitosis,1 Meiosis and 2 Mitosis,1 Meiosis and 3 Mitosis,No Meiosis and 2 Mitosis,C,Megasporogenesis : The process of formation of,"Megasporogenesis : The process of formation of
+megaspores from the megaspore mother cell is
+called 
+megasporogenesis. 
+Ovules 
+generally
+differentiate a single megaspore mother cell
+(MMC) in the micropylar region of the nucellus. It
+is a large cell containing dense cytoplasm and a
+prominent nucleus. The MMC undergoes meiotic
+division. In a majority of flowering plants, one of
+the megaspores is functional while the other
+three 
+degenerate. 
+Only 
+the 
+functional
+megaspore 
+develops 
+into 
+the 
+female
+gametophyte (embryo sac). The nucleus of the
+functional megaspore divides mitotically to form
+two nuclei which move to the opposite poles,
+forming the 2-nucleate embryo sac. Two more
+sequential mitotic nuclear divisions result in the
+ 
+ | 
+ | 
+1
+1
+2
+-2
+-1
+-2
+-1
+c
+c
+c
+3
+2
+c
+c
+c
+c
+c
+c
+c
+c
+c
+3
+c
+c
+c
+c
+c
+
+NEET
+formation of the 4-nucleate and later the 8-
+nucleate stages of the embryo sac.",,No,No,,neet-2025-biology-q154
+Biology,Chapter classification pending,2025,"Which of the following is an example of a 
+zygomorphic flower?",Petunia,Datura,Pea,Chilli,C,"In symmetry, the flower may be actinomorphic","In symmetry, the flower may be actinomorphic
+(radial symmetry) or zygomorphic (bilateral
+symmetry). When a flower can be divided into
+two equal radial halves in any radial plane
+passing through the centre, it is said to be
+actinomorphic, e.g., mustard, datura, chilli. When
+it can be divided into two similar halves only in
+one particular vertical plane, it is zygomorphic,
+e.g., pea, gulmohur, bean, Cassia.",,No,No,,neet-2025-biology-q155
+Biology,Chapter classification pending,2025,"After maturation, in primary lymphoid organs, the 
+lymphocytes migrate for interaction with antigens to 
+secondary lymphoid organ(s)/tissue(s) like: 
+ 
+A. thymus 
+ 
+B. bone marrow 
+ 
+C. spleen 
+ 
+D. lymph nodes 
+ 
+E. 
+Peyer's patches 
+ 
+Choose the correct answer from the options given 
+below:","B, C, D only","A, B, C only","E, A, B only","C, D, E only",D,Primary lymphoid organs: Bone marrow and,"Primary lymphoid organs: Bone marrow and
+thymus are the sites where immature
+lymphocytes differentiate into antigen-sensitive
+lymphocytes.
+After maturation, lymphocytes migrate to
+secondary lymphoid organs like Spleen, Lymph
+nodes, Tonsils, Peyer’s patches (small intestine),
+Appendix
+ Secondary organs are the sites of antigen–
+lymphocyte interaction. On encountering an
+antigen, lymphocytes proliferate and form
+effector cells.",,No,No,,neet-2025-biology-q156
+Biology,Chapter classification pending,2025,"Given below are two statements: 
+ 
+Statement I: Fig fruit is a non-vegetarian fruit as it 
+has enclosed fig wasps in it. 
+ 
+Statement II: Fig wasp and fig tree exhibit mutual 
+relationship as fig wasp completes its life cycle in 
+fig fruit and fig fruit gets pollinated by fig wasp. 
+ 
+In the light of the above statements, choose the most 
+appropriate answer from the options given below:",Both statement I and statement II are correct,Both statement I and statement II are incorrect,"Statement I is correct but statement II is 
+incorrect","Statement I is incorrect but statement II is 
+correct",B,"In many species of fig trees, there is a tight one-","In many species of fig trees, there is a tight one-
+to-one relationship with the pollinator species of
+wasp. It means that a given fig species can be
+pollinated only by its ‘partner’ wasp species and
+no other species. Fig flower is pollinated by wasp.
+Wasp lays eggs in a fig fruit. The female wasp
+uses the fruit not only as an oviposition (egg-
+laying) site but uses the developing seeds within
+the fruit for nourishing its larvae. The wasp
+pollinates the fig inflorescence while searching
+for suitable egg-laying sites. In return for the
+favour of pollination the fig offers the wasp some
+of its developing seeds, as food for the
+developing wasp larvae.",,No,No,,neet-2025-biology-q157
+Biology,Chapter classification pending,2025,"What is the main function of the spindle fibers 
+during mitosis?",To separate the chromosomes,To synthesize new DNA,To repair damaged DNA,To regulate cell growth,A,Small disc-shaped structures at the surface of,"Small disc-shaped structures at the surface of
+the centromeres are called kinetochores. These
+structures serve as the sites of attachment of
+spindle fibres to the chromosomes. At the onset
+of anaphase, each chromosome arranged at the
+metaphase plate is split simultaneously and the
+two daughter chromatids, now referred to as
+daughter chromosomes of the future daughter
+nuclei, begin their migration towards the two
+opposite poles. This is assisted by simultaneous
+elongation of spindle fibres.",,No,No,,neet-2025-biology-q158
+Biology,Chapter classification pending,2025,"Which one of the following is the characteristic 
+feature of gymnosperms?",Seeds are enclosed in fruits.,Seeds are naked.,Seeds are absent.,Gymnosperms have flowers for reproduction.,B,"The gymnosperms (gymnos : naked, sperma :","The gymnosperms (gymnos : naked, sperma :
+seeds) are plants in which the ovules are not
+enclosed by any ovary wall and remain exposed,
+both before and after fertilisation. The seeds that
+develop post-fertilisation, are not covered, i.e.,
+are naked.",,No,No,,neet-2025-biology-q159
+Biology,Chapter classification pending,2025,"Consider the following statements regarding 
+function of adrenal medullary hormones: 
+ 
+A. It causes pupilary constriction 
+ 
+B. It is a hyperglycemic hormone 
+ 
+C. It causes piloerection 
+ 
+D. It increases/strength of heart contraction 
+ 
+Choose the correct answer from the options given 
+below:",C and D Only,"B, C and D Only","A, C and D Only",D Only,B,Adrenal medullary hormone are adrenaline and,"Adrenal medullary hormone are adrenaline and
+nor-adrenaline it causes pupillary dilation,
+hyperglycemia, piloerection(erection of hair) and
+increase strength of heart contraction",,No,No,,neet-2025-biology-q160
+Biology,Chapter classification pending,2025,"Why can’t insulin be given orally to diabetic 
+patients?","Human body will elicit strong immune 
+response","It will be digested in Gastro-Intestinal (GI) 
+tract",Because of structural variation,"Its bioavailability will be increased 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",B,"Insulin is a protein hormone, and when taken","Insulin is a protein hormone, and when taken
+orally, it gets broken down by digestive enzymes
+in the stomach and small intestine, just like any
+other dietary protein. As a result, it loses its
+structure and function before it can enter the
+bloodstream.
+ To ensure it works properly, insulin is given
+through injections, allowing it to directly enter
+the bloodstream and perform its function of
+regulating glucose levels in diabetic patients.",,No,No,,neet-2025-biology-q161
+Biology,Chapter classification pending,2025,"Match List-I with List-II. 
+List-I 
+List-II 
+A. 
+Pteridophyte 
+I. 
+Salvia 
+B. 
+Bryophyte 
+II. 
+Ginkgo 
+C. 
+Angiosperm 
+III. 
+Polytrichum 
+D. 
+Gymnosperm IV. 
+Salvinia 
+ 
+Choose the option with all correct matches.","A-III, B-IV, C-II, D-I","A-IV, B-III, C-I, D-II","A-III, B-IV, C-I, D-II","A-IV, B-III, C-II, D-I",B,Salvia,"Salvia 
+is 
+an 
+angiosperm. 
+Ginkgo 
+is 
+a
+gymnosperm. Polytrichum is a moss (bryophyte).
+Salvinia is a pteridophyte.",,No,No,,neet-2025-biology-q162
+Biology,Chapter classification pending,2025,"Who proposed that the genetic code for amino acids 
+should be made up of three nucleotides?",George Gamow,Francis Crick,Jacque Monod,Franklin Stahl,A,"It was George Gamow, a physicist, who argued","It was George Gamow, a physicist, who argued
+that since there are only 4 bases and if they have
+to code for 20 amino acids, the code should
+constitute a combination of bases. He suggested
+that in order to code for all the 20 amino acids,
+the code should be made up of three
+nucleotides. This was a very bold proposition,
+because a permutation combination of 43 (4 × 4
+× 4) would generate 64 codons; generating many
+more codons than required.",,No,No,,neet-2025-biology-q163
+Biology,Chapter classification pending,2025,"Match List-I with List-II. 
+List-I 
+List-II 
+A. 
+The 
+Evil 
+Quartet 
+I. 
+Cryopreservation 
+B. 
+Ex 
+situ 
+conservation 
+II. 
+Alien 
+species 
+invasion 
+C. 
+Lantana 
+camara 
+III. 
+Causes 
+of 
+biodiversity losses 
+D. 
+Dodo 
+IV. 
+Extinction 
+ 
+Choose the option with all correct matches.","A-III, B-II, C-I, D-IV","A-III, B-I, C-II, D-IV","A-III, B-IV, C-II, D-I","A-III, B-II, C-IV, D-I",B,Causes of biodiversity losses: The accelerated,"Causes of biodiversity losses: The accelerated
+rates of species extinctions that the world is
+ 
+ | 
+ | 
+
+NEET
+facing now are largely due to human activities.
+There are four major causes (‘ The Evil Quartet
+’ is the sobriquet used to describe them)
+In recent years ex situ conservation has
+advanced beyond keeping threatened species
+in enclosures. Now gametes of threatened
+species can be preserved in viable and fertile
+condition 
+for 
+long 
+periods 
+using
+cryopreservation techniques.
+Familiar with the environmental damage
+caused and threat posed to our native species
+by invasive weed species like carrot grass
+(Parthenium), Lantana and water hyacinth
+(Eicchornia).
+Some examples of recent extinctions include
+the 
+dodo 
+(Mauritius), 
+quagga 
+(Africa),
+thylacine 
+(Australia), 
+Steller’s 
+Sea 
+Cow
+(Russia).",,No,No,,neet-2025-biology-q164
+Biology,Chapter classification pending,2025,"Which of the following hormones released from the 
+pituitary 
+is 
+actually 
+synthesized 
+in 
+the 
+hypothalamus?",Luteinizing hormone (LH),Anti-diuretic hormone (ADH),Follicle-stimulating hormone (FSH),Adenocorticotrophic hormone (ACTH),B,Neurohypophysis (pars nervosa) also known as,"Neurohypophysis (pars nervosa) also known as
+posterior pituitary, stores and releases two
+hormones called oxytocin and vasopressin (anti-
+diuretic hormone), which are actually synthesised
+by the hypothalamus and are transported
+axonally to neurohypophysis.",,No,No,,neet-2025-biology-q165
+Biology,Chapter classification pending,2025,"Role of the water vascular system in Echinoderms 
+is: 
+ 
+A. Respiration and Locomotion 
+ 
+B. Excretion and Locomotion 
+ 
+C. Capture and transport of food 
+ 
+D. Digestion and Respiration 
+ 
+E. 
+Digestion and Excretion 
+ 
+Choose the correct answer from the options given 
+below:",A and B Only,A and C Only,B and C Only,"B, D and E Only",B,The most distinctive feature of echinoderms is,"The most distinctive feature of echinoderms is
+the presence of water vascular system which
+helps in locomotion, capture and transport of
+food and respiration.",,No,No,,neet-2025-biology-q166
+Biology,Chapter classification pending,2025,"Which of the following type of immunity is present 
+at the time of birth and is a non-specific type of 
+defence in the human body?",Acquired Immunity,Innate Immunity,Cell-mediated Immunity,Humoral Immunity,B,"Innate immunity is non-specific type of defence,","Innate immunity is non-specific type of defence,
+that is present at the time of birth.",,No,No,,neet-2025-biology-q167
+Biology,Chapter classification pending,2025,"In bryophytes, the gemmae help in which one of the 
+following?",Sexual reproduction,Asexual reproduction,Nutrient absorption,Gaseous exchange,B,Asexual reproduction in liverworts takes place by,"Asexual reproduction in liverworts takes place by
+fragmentation of thalli, or by the formation of
+specialised structures called gemmae (sing.
+gemma). 
+Gemmae 
+are 
+green, 
+multicellular,
+asexual buds, which develop in small receptacles
+called gemma cups located on the thalli. The
+gemmae become detached from the parent
+body and germinate to form new individuals.",,No,No,,neet-2025-biology-q168
+Biology,Chapter classification pending,2025,"In frog, the Renal portal system is a special venous 
+connection that acts to link :",Liver and intestine,Liver and kidney,Kidney and intestine,Kidney and lower part of body,D,Special venous connection between the kidney,"Special venous connection between the kidney
+and lower parts of the body is present in frogs.
+This is called renal portal system.",,No,No,,neet-2025-biology-q169
+Biology,Chapter classification pending,2025,"Given below are two statements: 
+ 
+Statement I: In ecosystem, there is unidirectional 
+flow of energy of sun from producers to consumers. 
+ 
+Statement II: Ecosystems are exempted from 2nd 
+law of thermodynamics. 
+ 
+In the light of the above statements, choose the most 
+appropriate answer from the options given below:",Both Statement I and Statement II are correct,Both Statement I and Statement II are incorrect,"Statement I is correct but Statement II is 
+incorrect","Statement I is incorrect but Statement II is 
+correct 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",C,Ecosystems are not exempt from the Second Law,"Ecosystems are not exempt from the Second Law
+of thermodynamics. They need a constant supply
+of energy to synthesise the molecules they
+require, to counteract the universal tendency
+toward increasing disorderliness.",,No,No,,neet-2025-biology-q170
+Biology,Chapter classification pending,2025,"Which of the following statements about RuBisCO 
+is true?",It is active only in the dark.,"It has higher affinity for oxygen than carbon 
+dioxide.","It is an enzyme involved in the photolysis of 
+water.",It catalyzes the carboxylation of RuBP.,D,Carboxylation is the most crucial step of the,"Carboxylation is the most crucial step of the
+Calvin cycle where CO is utilised for the
+carboxylation of RuBP. This reaction is catalysed
+by the enzyme RuBP carboxylase which results in
+the formation of two molecules of 3-PGA. Since
+this enzyme also has an oxygenation activity it
+would be more correct to call it RuBP
+carboxylase-oxygenase or RuBisCO. RuBisCO has
+a much greater affinity for CO when the CO : O
+is nearly equal",,No,No,,neet-2025-biology-q171
+Biology,Chapter classification pending,2025,"Which of the following enzyme(s) are NOT 
+essential for gene cloning? 
+ 
+A. Restriction enzymes 
+ 
+B. DNA ligase 
+ 
+C. DNA mutase 
+ 
+D. DNA recombinase 
+ 
+E. 
+DNA polymerase 
+ 
+Choose the correct answer from the options given 
+below :",C and D only,A and B only,D and E only,B and C only,A,The enzymes essential for gene cloning are:,"The enzymes essential for gene cloning are: 
+Restriction enzyme - It recognises a specific
+sequence of nucleotides in double stranded DNA
+and cuts the DNA at a specific location.
+DNA ligase - They join broken pieces of DNA
+strand together during DNA replication.
+DNA polymerase - They function by replicating
+DNA by synthesizing new DNA strands using
+existing DNA strands as templates.
+ 
+DNA mutase and DNA recombinase are not
+essential for gene cloning. As DNA mutase are
+enzymes that catalyse the movement of a
+functional group within a single molecule,
+effectively rearranging the molecular structure.
+DNA recombinase facilitates the exchange of
+DNA strands between two segments that share
+partial sequence homology.",,No,No,,neet-2025-biology-q172
+Biology,Chapter classification pending,2025,"Read the following statements on plant growth and 
+development. 
+ 
+ A. Parthenocarpy can be induced by auxins. 
+ 
+B. Plant growth regulators can be involved in 
+promotion as well as inhibition of growth. 
+ 
+C. Dedifferentiation is a pre-requisite for re-
+differentiation. 
+ 
+D. Abscisic acid is a plant growth promoter. 
+ 
+E. 
+Apical dominance promotes the growth of 
+lateral buds. 
+ 
+Choose the option with all correct statements.","A, B, C only","A, C, E only","A, D, E only","B, D, E only",A,A. True – Auxins can induce parthenocarpy,"A. True – Auxins can induce parthenocarpy
+(formation of seedless fruits).
+B. True – Plant growth regulators can be
+involved in promotion as well as inhibition of
+growth.
+C. True – Dedifferentiation is necessary before
+a cell can re-differentiate.
+D. Incorrect – Abscisic acid (ABA) is a growth
+inhibitor, not a promoter.
+E. Incorrect – Apical dominance (due to auxin)
+inhibits lateral bud growth.
+ 
+ | 
+ | 
+2
+2
+2
+2
+
+NEET",,No,No,,neet-2025-biology-q173
+Biology,Chapter classification pending,2025,"Which factor is important for termination of 
+transcription?", (alpha), (sigma), (rho), (gamma),C,The rho (ρ) factor is essential for the termination,"The rho (ρ) factor is essential for the termination
+of transcription in prokaryotes. It binds to the
+RNA and causes the RNA polymerase to
+dissociate from the DNA template, ending
+transcription.",,No,No,,neet-2025-biology-q174
+Biology,Chapter classification pending,2025,"Frogs respire in water by skin and buccal cavity and 
+on land by skin, buccal cavity and lungs. 
+ 
+Choose the correct answer from the following :","The statement is true for water but false for 
+land",The statement is true for both the environment,"The statement is false for water but true for 
+land",The statement is false for both the environment,C,Frog respires in water by skin (cutaneous,"Frog respires in water by skin (cutaneous
+respiration) whereas on land the buccal cavity,
+skin and lungs act as the respiratory organs.",,No,No,,neet-2025-biology-q175
+Biology,Chapter classification pending,2025,"Twins are born to a family that lives next door to 
+you. The twins are a boy and a girl. Which of the 
+following must be true?",They are monozygotic twins.,They are fraternal twins.,"They were conceived through in vitro 
+fertilization.",They have 75% identical genetic content.,B,In the question the twins given are a boy and a,"In the question the twins given are a boy and a
+girl. This shows these are developed from two
+separate fertilized eggs i,e each have individual
+sperm and ovum. This type of twins are fraternal
+twins or dizygotic twins.",,No,No,,neet-2025-biology-q176
+Biology,Chapter classification pending,2025,"Which of the following microbes is NOT involved 
+in the preparation of household products? 
+ 
+A. Aspergillus niger 
+ 
+B. Lactobacillus 
+ 
+C. Trichoderma polysporum 
+ 
+D. Saccharomyces cerevisiae 
+ 
+E. 
+Propionibacterium sharmanii 
+ 
+Choose the correct answer from the options given 
+below:",A and B only,A and C only,C and D only,C and E only,B,A. Aspergillus niger – Used industrially for,"A. Aspergillus niger – Used industrially for
+citric acid production, not for household
+products
+B. Lactobacillus – Used in curd formation
+C. Trichoderma polysporum – Produces
+immunosuppressive drug (Cyclosporin A), not
+used in household products
+D. Saccharomyces cerevisiae – Used in baking
+and alcohol fermentation
+E. Propionibacterium sharmanii – Used in Swiss
+cheese production
+So, A and C are NOT involved in household
+product preparation.",,No,No,,neet-2025-biology-q177
+Biology,Chapter classification pending,2025,"Match List-I with List-II. 
+List-I 
+List-II 
+A. 
+Progesterone 
+I. 
+Pars intermedia 
+B. 
+Relaxin 
+II. 
+Ovary 
+C. 
+Melanocyte 
+stimulating 
+hormone 
+III. 
+Adrenal Medulla 
+D. 
+Catecholamines 
+IV. 
+Corpus luteum 
+ 
+Choose the correct answer from the options given 
+below:","A-IV, B-II, C-I, D-III","A-IV, B-II, C-III, D-I","A-II, B-IV, C-I, D-III","A-III, B-II, C-IV, D-I 
+
+ NEET (UG)-2025 [Code – 45] 
+ENGLISH",A,Progesterone is secreted from corpus luteum.,"Progesterone is secreted from corpus luteum.
+Relaxin is secreted from the ovary.
+Melanocyte stimulating hormone is secreted
+from Pars intermedia.
+The adrenal medulla secretes two hormones
+called adrenaline or epinephrine and
+noradrenaline or norepinephrine. These are
+commonly called as catecholamines.",,No,No,,neet-2025-biology-q178
+Biology,Chapter classification pending,2025,"The blue and white selectable markers have been 
+developed which differentiate recombinant colonies 
+from non-recombinant colonies on the basis of their 
+ability to produce colour in the presence of a 
+chromogenic substrate. 
+ 
+Given below are two statements about this method: 
+ 
+Statement I: The blue coloured colonies have DNA 
+insert in the plasmid and they are identified as 
+recombinant colonies. 
+ 
+Statement II: The colonies without blue colour 
+have DNA insert in the plasmid and are identified as 
+recombinant colonies. 
+ 
+In the light of the above statements, choose the most 
+appropriate answer from the options given below:",Both Statement I and Statement II are correct,Both Statement I and Statement II are incorrect,"Statement I is correct but Statement II is 
+incorrect","Statement I is incorrect but Statement II is 
+correct",D,Selectable markers have been developed which,"Selectable markers have been developed which
+differentiate recombinants from non-
+recombinants on the basis of their ability to
+produce colour in the presence of a chromogenic
+substrate. In this, a recombinant DNA is inserted
+within the coding sequence of an enzyme, β-
+galactosidase. This results into inactivation of the
+gene for synthesis of this enzyme, which is
+referred to as insertional
+Inactivation. The presence of a chromogenic
+substrate gives blue coloured colonies if the
+plasmid in the bacteria does not have an insert.
+Presence of insert results into insertional
+inactivation of the
+β-galactosidase gene and the colonies do not
+produce any colour, these are identified as
+recombinant colonies.",,No,No,,neet-2025-biology-q179
+Biology,Chapter classification pending,2025,"Which one of the following equations represents the 
+Verhulst-Pearl Logistic Growth of population?","–
+
+
+
+
+
+
+dN
+K
+N
+r
+dt
+K","–
+
+
+
+
+
+
+
+dN
+K
+N
+rN
+dt
+K","–
+
+
+
+
+
+
+
+dN
+N
+K
+rN
+dt
+N","–
+
+
+
+
+
+
+
+dN
+r
+K
+N
+dt
+K
+ 
+■■■ 
+ 
+ 
+PW Web/App - https://smart.link/7wwosivoicgd4 
+Library- https:/mart.link/sdfez8ejd80if",B,This is the Verhulst-Pearl Logistic Growth,"This is the Verhulst-Pearl Logistic Growth
+equation, where:
+N = population size
+r = intrinsic rate of natural increase
+K = carrying capacity
+ = rate of change in population size
+It describes population growth that slows as the
+population reaches the carrying capacity (K).
+ 
+ 
+ | 
+ | 
+= rN (
+)
+dN
+dt
+K−N
+K
+dN
+dt",,No,No,,neet-2025-biology-q180

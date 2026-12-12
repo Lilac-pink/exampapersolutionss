@@ -1,0 +1,49 @@
+---
+import { getCollection } from 'astro:content';
+import Base from '../layouts/Base.astro';
+const qs = (await getCollection('questions')).sort((a, b) => b.data.year - a.data.year || a.id.localeCompare(b.id));
+const subjects = [...new Set(qs.map((q) => q.data.subject))];
+const years = [...new Set(qs.map((q) => q.data.year))].sort((a, b) => b - a);
+---
+<Base title="NEET PYQ Solutions – step-by-step explanations">
+  <link slot="head" rel="stylesheet" href="/pagefind/pagefind-ui.css" is:inline />
+  <div class="layout">
+    <aside class="side">
+      <div id="search"></div>
+      <div class="chips" id="chips">
+        <button class="chip" data-s="" aria-pressed="true">All</button>
+        {subjects.map((s) => <button class="chip" data-s={s} aria-pressed="false">{s}</button>)}
+      </div>
+      <select id="y" aria-label="Year"><option value="">All years</option>{years.map((y) => <option>{y}</option>)}</select>
+    </aside>
+    <section>
+      <div class="ad">Ad space</div>
+      {qs.map((q) => (
+        <a class="item" href={`/neet/${q.id}/`} data-s={q.data.subject} data-y={q.data.year}>
+          <small>{q.data.subject} · {q.data.chapter} · {q.data.year}</small>
+          <span>{q.data.question}</span>
+        </a>
+      ))}
+    </section>
+  </div>
+  <script is:inline src="/pagefind/pagefind-ui.js"></script>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', function () {
+      if (window.PagefindUI) new PagefindUI({ element: '#search', showSubResults: false, showImages: false });
+      var subj = '', y = document.getElementById('y');
+      function run() {
+        document.querySelectorAll('.item').forEach(function (a) {
+          a.style.display = (!subj || a.dataset.s === subj) && (!y.value || a.dataset.y === y.value) ? '' : 'none';
+        });
+      }
+      document.querySelectorAll('.chip').forEach(function (c) {
+        c.onclick = function () {
+          subj = c.dataset.s;
+          document.querySelectorAll('.chip').forEach(function (x) { x.setAttribute('aria-pressed', x === c ? 'true' : 'false'); });
+          run();
+        };
+      });
+      y.onchange = run;
+    });
+  </script>
+</Base>

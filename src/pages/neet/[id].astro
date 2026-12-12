@@ -1,0 +1,49 @@
+---
+import { getCollection, render } from 'astro:content';
+import Base from '../../layouts/Base.astro';
+export async function getStaticPaths() {
+  const qs = (await getCollection('questions')).sort((a, b) => b.data.year - a.data.year || a.id.localeCompare(b.id));
+  return qs.map((q, i) => ({ params: { id: q.id }, props: { q, prev: qs[i - 1]?.id, next: qs[i + 1]?.id } }));
+}
+const { q, prev, next } = Astro.props;
+const { Content } = await render(q);
+const d = q.data;
+const L = 'ABCD';
+const alt = d.diagramAlt ?? 'Diagram for this question';
+const ld = {
+  '@context': 'https://schema.org',
+  '@type': 'QAPage',
+  mainEntity: {
+    '@type': 'Question', name: d.question, text: d.question, answerCount: 1,
+    acceptedAnswer: { '@type': 'Answer', text: `Correct answer: ${L[d.answer]}. ${d.options[d.answer]}. ${d.concept}` },
+  },
+};
+---
+<Base title={`${d.question.slice(0, 70)} | NEET ${d.year} ${d.subject} solution`} description={`Step-by-step solution: ${d.question.slice(0, 120)}`}>
+  <script slot="head" type="application/ld+json" set:html={JSON.stringify(ld)} />
+  <article data-pagefind-body>
+    <a class="back" href="/">← All questions</a>
+    <div class="qpage">
+      <div class="qcol">
+        <p class="meta">{d.subject} · {d.chapter} · {d.year}</p>
+        <h1>{d.question}</h1>
+        {d.questionDiagram && <figure><img src={`/diagrams/${d.questionDiagram}`} alt={alt} loading="lazy" /></figure>}
+        {d.options.map((o, i) => <div class={'opt' + (i === d.answer ? ' right' : '')}><b>{L[i]}.</b> {o}</div>)}
+        <div class="ans">Correct answer: {L[d.answer]}. {d.options[d.answer]}</div>
+      </div>
+      <div class="scol">
+        <h2>Concept</h2><p>{d.concept}</p>
+        <h2>Solution</h2>
+        {d.solutionDiagram && <figure><img src={`/diagrams/${d.solutionDiagram}`} alt={alt} loading="lazy" /></figure>}
+        <div class="sol"><Content /></div>
+        <h2>Common mistake</h2><p>{d.mistake}</p>
+        <div class="ad">Ad space</div>
+      </div>
+    </div>
+  </article>
+  <nav class="pn" aria-label="Question navigation">
+    <a href={prev ? `/neet/${prev}/` : '#'} aria-disabled={prev ? 'false' : 'true'}>← Previous</a>
+    <a href="/">All</a>
+    <a href={next ? `/neet/${next}/` : '#'} aria-disabled={next ? 'false' : 'true'}>Next →</a>
+  </nav>
+</Base>
