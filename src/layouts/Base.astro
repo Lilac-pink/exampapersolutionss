@@ -12,6 +12,12 @@ const canonical = new URL(Astro.url.pathname, Astro.site);
   <meta name="description" content={description} />
   <link rel="canonical" href={canonical} />
   <slot name="head" />
+  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-W97PHMFM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 </head>
 <body>
   <main>
